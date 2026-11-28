@@ -115,6 +115,18 @@ def cargar_modelo():
     return modelo, meta
 
 
+def cargar_tvae():
+    """Carga TVAE (entrenado por 04_comparar.py) con los mismos metadatos de reglas."""
+    import torch
+    from ctgan import TVAE
+    ruta = MODELOS / "tvae_ventas.pt"
+    if not ruta.exists():
+        raise FileNotFoundError("No existe TVAE. Ejecuta primero: python 04_comparar.py")
+    modelo = TVAE.load(str(ruta))
+    modelo.set_device(torch.device("cpu"))
+    return modelo
+
+
 def exportar(df: pd.DataFrame, semilla: int = SEMILLA, anio: int = ANIO_EXPORT) -> pd.DataFrame:
     """Agrega lo que NO aprende el modelo: id, día, subtotal y marca de sintético."""
     rng = np.random.default_rng(semilla)
@@ -147,7 +159,9 @@ def generar_ventas(modelo, meta: dict, n: int, categoria: str | None = None,
         rondas += 1
         tasa = validas / total if total else 0.5   # rendimiento observado -> pide lo justo
         pedir = int(min(20000, (n - validas) / max(tasa, 0.02) * 1.2)) + 50
-        crudo = modelo.sample(pedir, "categoria", categoria) if categoria else modelo.sample(pedir)
+        # Solo CTGAN acepta condición; TVAE genera sin ella y el filtro de abajo deja la categoría
+        condicionable = categoria and type(modelo).__name__ == "CTGAN"
+        crudo = modelo.sample(pedir, "categoria", categoria) if condicionable else modelo.sample(pedir)
         df = de_modelo(crudo)
         ok = reglas(df, meta)["todas"].to_numpy()
         if categoria:  # CTGAN solo AUMENTA la probabilidad de la categoría: se filtra

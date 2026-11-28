@@ -133,7 +133,7 @@ pip install -r requirements.txt
 | **2** | `python 01_entrenar.py` | `--epocas 1000` · `--batch 500` (múltiplo de 10) · `--muestra N` · `--gpu` |
 | **3** | `python 03_evaluar.py` | `--n` (por defecto, el tamaño del test) |
 | **4** | `python 02_generar.py --n 500` | `--categoria "Tecnología"` · `--semilla N` · `--salida RUTA` |
-| **5** | `streamlit run app_demo.py` | Formulario: cantidad, categoría y semilla → descarga el CSV |
+| **5** | `streamlit run app_demo.py` | Demo: genera con CTGAN o TVAE y descarga el CSV; pestaña para comparar los dos datasets lado a lado con todas las métricas |
 
 ### Análisis y reproducibilidad
 
@@ -142,7 +142,8 @@ pip install -r requirements.txt
 | **A** | `python 04_comparar.py` | `--semillas 3` · `--n` · `--epocas-tvae 300` · `--reentrenar-tvae` | ~3 min |
 | **B** | `python 05_ajustar.py` | `--solo CTGAN-C TVAE-B` · `--resumen` · `--final "CTGAN-D b500 e1000"` | ~1 h 45 min |
 | **C** | `python 06_semillas.py` | `--resumen` | ~35 min |
-| **D** | `pytest` | — | ~5 s |
+| **D** | `python 07_texto_y_rubro.py` | `--semillas 3` · `--n` | ~1 min |
+| **E** | `pytest` | — | ~6 s |
 <!-- END AUTO-GENERATED -->
 
 > [!TIP]
@@ -165,6 +166,9 @@ pip install -r requirements.txt
 - **Privacidad (DCR):** para cada fila sintética se busca la venta del historial más parecida y se compara con lo que ocurre con ventas reales nuevas:
   - **ratio ≈ 1:** no memoriza;
   - **ratio ≪ 1:** copia.
+- **Texto (BLEU / ROUGE):** cada venta se escribe como una frase de campos en orden fijo (`categoria=… subcategoria=… precio=p7 …`, con el precio en deciles del entrenamiento). *BLEU-4* mide qué parte de lo generado existe en ventas reales (precisión), *ROUGE-n* qué parte de lo real se reproduce (cobertura), *ROUGE-L* el parecido con la venta real más cercana y *Distinct-4* la variedad (`metricas_texto.py`).
+- **Métrica del rubro:** equivalente al *clinical term recall* de medicina o al *technical wording recall* de detección de engaños. Los "términos" son combinaciones que un analista de ventas reconoce: catálogo (categoría·subcategoría), precio de cada subcategoría, descuento por subcategoría, envío·segmento y estacionalidad. Se reportan el *recall* (términos reales que aparecen) y el porcentaje de filas con *términos inventados*.
+- **Adaptador:** capa de post-procesamiento que **repara** las filas en lugar de descartarlas (categoría deducida de la subcategoría, precio recortado al rango de su subcategoría). Se compara con la salida cruda y con el filtro (`generadores.Adaptador`).
 - **Robustez:** cada modelo se entrena con 3 semillas, y una diferencia solo se da por buena si supera la variación entre semillas.
 - **Prueba funcional:** el CSV exportado se vuelve a leer y se valida como lo haría el sistema comercial: columnas, ausencia de nulos, IDs únicos, subtotal y reglas al 100 %.
 
@@ -178,6 +182,8 @@ pip install -r requirements.txt
 4. **El condicionamiento de CTGAN no funciona.** Al pedirle una subcategoría, solo ~6 % de las filas son de esa subcategoría, con cualquier configuración. Por eso el producto usa **muestreo por rechazo**: genera de más y descarta lo que no cumple las reglas.
 5. **Ningún modelo memoriza.** DCR ≈ 1 y coincidencias exactas ≈ 0 %. La "copia de filas reales" da DCR = 0, que es justo el caso que la métrica debe detectar.
 6. **La cópula gaussiana no capta relaciones entre categorías sin orden** (por ejemplo, categoría y subcategoría): solo el 46 % de sus filas son coherentes.
+7. **BLEU/ROUGE muestran un balance entre precisión y variedad.** TVAE tiene el BLEU-4 más alto (0,96, igual que las filas reales), pero su Distinct-4 (0,24) queda por debajo del real (0,30): genera combinaciones reales, aunque más repetidas. CTGAN es más variado (0,38) e inventa algo más (2,4 % de filas con términos inexistentes frente a 1,3 % de TVAE). En ROUGE-2 la base jerárquica (0,92) iguala a las filas reales y supera a los dos modelos (~0,83).
+8. **El adaptador ayuda poco a los modelos buenos y no salva a los malos.** En TVAE y CTGAN repara entre el 6 % y el 10 % de las filas y queda a la par del filtro (TSTR F1 0,47 frente a 0,45 en TVAE). En la cópula repara el 58 % de las filas y el R² cae a 0,09: post-procesar no reemplaza a un modelo que aprendió mal las relaciones.
 
 ---
 

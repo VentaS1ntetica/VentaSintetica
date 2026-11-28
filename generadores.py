@@ -213,6 +213,39 @@ class ConFiltro(Generador):
         return pd.concat(buenas, ignore_index=True).head(n)
 
 
+class Adaptador(Generador):
+    """Capa de post-procesamiento que REPARA las filas en lugar de descartarlas.
+
+    Es el equivalente tabular de un "adaptador": no reentrena el modelo, corrige su
+    salida con conocimiento del catálogo sacado SOLO del entrenamiento.
+      1. categoría  := la dueña de la subcategoría (la subcategoría es el dato más específico)
+      2. precio     := recortado al rango [mín, máx] observado en esa subcategoría
+      3. descuento  := recortado a [0, descuento máximo]
+      4. cantidad   := al menos 1
+    Ventaja frente al filtro: no tira filas, así que no sesga hacia lo que el modelo
+    ya hacía bien. Riesgo: el recorte acumula precios en los bordes del rango.
+    """
+
+    def __init__(self, base: Generador, meta: dict, train: pd.DataFrame):
+        self.base, self.meta = base, meta
+        self.duena = {s: k for k, subs in meta["cat_sub"].items() for s in subs}
+        self.rango = train.groupby("subcategoria")["precio_unitario"].agg(["min", "max"])
+        self.nombre, self.familia = f"{base.nombre} + adaptador", base.familia
+        self.reparadas = 0.0
+
+    def sample(self, n, semilla):
+        df = self.base.sample(n, semilla).copy()
+        antes = df.copy()
+        df["categoria"] = df["subcategoria"].map(self.duena).fillna(df["categoria"])
+        lo = df["subcategoria"].map(self.rango["min"])
+        hi = df["subcategoria"].map(self.rango["max"])
+        df["precio_unitario"] = df["precio_unitario"].clip(lower=lo, upper=hi).round(2)
+        df["descuento"] = df["descuento"].clip(0, self.meta["descuento_max"])
+        df["cantidad"] = df["cantidad"].clip(lower=1)
+        self.reparadas = float((antes[c.MODELADAS] != df[c.MODELADAS]).any(axis=1).mean())
+        return df[c.MODELADAS]
+
+
 class Estratificado(Generador):
     """Modelo híbrido: la PROPORCIÓN de subcategorías se toma del historial (estructura conocida
     del catálogo) y el modelo genera el resto de columnas dentro de cada subcategoría.

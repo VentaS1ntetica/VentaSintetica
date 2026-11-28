@@ -194,3 +194,38 @@ def test_modelo_real_genera_ventas_validas():
     assert list(df.columns) == c.COLUMNAS_EXPORT
     assert c.reglas(df, meta)["todas"].all()
     assert info["tasa_validez_cruda"] > 0.8
+
+
+# ----------------------------------------------------------------------------
+# Métricas de texto (BLEU / ROUGE), del rubro y adaptador
+# ----------------------------------------------------------------------------
+import metricas_texto as mtx  # noqa: E402
+
+
+def test_frases_tienen_8_campos_en_orden(train):
+    f = mtx.frases(train.head(5), mtx.cortes_precio(train))
+    assert all(len(x.split(" ")) >= 8 for x in f)
+    assert f[0].startswith("categoria=")
+    assert mtx.tokens(train.head(5), mtx.cortes_precio(train)).shape == (5, 8)
+
+
+def test_bleu_y_rouge_valen_1_contra_si_mismos(train):
+    tok = mtx.tokens(train.head(400), mtx.cortes_precio(train))
+    assert mtx.bleu(tok, tok)["BLEU-4"] == pytest.approx(1.0)
+    assert mtx.rouge_n(tok, tok, 2) == pytest.approx(1.0)
+    assert mtx.rouge_l(tok, tok) == pytest.approx(1.0)
+
+
+def test_bleu_baja_con_columnas_independientes(train, test_real):
+    m_real = mtx.metricas_texto(train.sample(1500, random_state=1), test_real, train)
+    m_ind = mtx.metricas_texto(g.BaseIndependiente().fit(train).sample(1500, 1), test_real, train)
+    assert m_ind["BLEU-4 ↑"] < m_real["BLEU-4 ↑"]
+    assert m_ind["Términos inventados_% ↓"] > 5 > m_real["Términos inventados_% ↓"]
+
+
+def test_adaptador_repara_sin_descartar_filas(train, meta):
+    ad = g.Adaptador(g.BaseIndependiente().fit(train), meta, train)
+    df = ad.sample(800, 3)
+    assert len(df) == 800                                  # no tira filas, a diferencia del filtro
+    assert c.reglas(df, meta)["todas"].all()
+    assert ad.reparadas > 0.3                              # columnas independientes: hay mucho que reparar
