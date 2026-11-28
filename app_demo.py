@@ -50,6 +50,7 @@ html, body, p, label, h1, h2, h3, h4, input, button, textarea, [data-testid="stM
             box-shadow:0 1px 2px rgba(16,24,40,.04); }}
 .titulo {{ font-size:13px; font-weight:700; color:var(--tinta); margin:0 0 14px; display:flex; align-items:center; gap:8px; }}
 .titulo i {{ display:none; }}
+.tarjeta.vacio {{ text-align:center; color:var(--suave); padding:44px 20px; border-style:dashed; background:transparent; box-shadow:none; margin-top:18px; }}
 .cab-duelo {{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; margin-bottom:8px; }}
 .cab-duelo b {{ font-size:13px; font-weight:700; color:var(--tinta); }}
 .cab-duelo span {{ font-size:11px; font-weight:600; letter-spacing:.04em; color:var(--suave); }}
@@ -249,12 +250,18 @@ with tab_duelo:
         c1, c2, c3 = st.columns([1, 1, 1], vertical_alignment="bottom")
         n_cmp = c1.number_input("Ventas por modelo", 500, 5000, 2000, 500)
         sem_cmp = c2.number_input("Semilla", 0, value=c.SEMILLA, step=1, key="sem_cmp")
+        params_cmp = (int(n_cmp), int(sem_cmp))
         if c3.button("Iniciar duelo", type="primary", width="stretch"):
             with st.spinner("Generando y midiendo (unos 20 s)…"):
-                st.session_state["cmp"] = comparar(int(n_cmp), int(sem_cmp))
+                st.session_state["cmp"] = (params_cmp, comparar(*params_cmp))
 
-    if "cmp" in st.session_state:
-        datasets, res = st.session_state["cmp"]
+    # Solo se muestran resultados del duelo que el usuario lanzó con los valores actuales
+    guardado = st.session_state.get("cmp")
+    if guardado is None or guardado[0] != params_cmp:
+        html_('<div class="tarjeta vacio">Elige la cantidad de ventas y la semilla, y pulsa '
+              '<b>Iniciar duelo</b> para generar con los dos modelos y comparar sus métricas.</div>')
+    else:
+        datasets, res = guardado[1]
         filas, cuenta = {}, {"CTGAN": 0, "TVAE": 0, None: 0}
         for grupo, items in GRUPOS.items():
             filas[grupo] = []
@@ -333,14 +340,19 @@ with tab_gen:
         n = c2.number_input("Ventas", 1, 20000, 500, 100)
         categoria = c3.selectbox("Categoría", ["Todas"] + meta["categorias"])
         semilla = c4.number_input("Semilla", 0, value=c.SEMILLA, step=1)
+        params_gen = (modelo_sel, int(n), categoria, int(semilla))
         if c5.button("Generar", type="primary", width="stretch"):
             with st.spinner(f"Generando con {modelo_sel}…"):
                 df, info = c.generar_ventas(modelos[modelo_sel], meta, int(n),
                                             None if categoria == "Todas" else categoria, int(semilla))
-            st.session_state["gen"] = (modelo_sel, df, info, int(n))
+            st.session_state["gen"] = (params_gen, df, info)
 
-    if "gen" in st.session_state:
-        modelo_sel, df, info, pedidas = st.session_state["gen"]
+    guardado = st.session_state.get("gen")
+    if guardado is None or guardado[0] != params_gen:
+        html_('<div class="tarjeta vacio">Elige el modelo, la cantidad, la categoría y la semilla, y pulsa '
+              '<b>Generar</b>.</div>')
+    else:
+        (modelo_sel, pedidas, _, _), df, info = guardado
         col = COLOR[modelo_sel]
         cifras = [("ventas generadas", f"{info['entregadas']:,}"), ("segundos", f"{info['segundos']:.2f}"),
                   ("válidas sin filtrar", f"{info['tasa_validez_cruda']:.1%}"),
