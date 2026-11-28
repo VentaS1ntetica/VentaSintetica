@@ -1,0 +1,11 @@
+﻿,Base jerárquica,CTGAN,TVAE
+cumple_todas_las_reglas_%,100.000 ± 0.000,92.872 ± 0.921,95.439 ± 0.742
+KS precio por categoría ↓,0.047 ± 0.008,0.093 ± 0.021,0.082 ± 0.017
+Error rel. precio mediano/subcat. ↓,0.125 ± 0.008,0.253 ± 0.020,0.262 ± 0.035
+TVD marginales (7 col.) ↓,0.032 ± 0.002,0.108 ± 0.012,0.071 ± 0.010
+TVD relaciones entre pares (21) ↓,0.085 ± 0.003,0.188 ± 0.018,0.145 ± 0.015
+TSTR F1 categoría ↑,0.510 ± 0.012,0.478 ± 0.005,0.474 ± 0.026
+TSTR R² log(precio) ↑,0.486 ± 0.003,0.443 ± 0.016,0.467 ± 0.006
+DCR ratio (≈1 ideal; ≪1 memoriza),1.000 ± 0.000,1.004 ± 0.001,1.000 ± 0.000
+Segundos de entrenamiento,0.000 ± 0.000,699.510 ± 13.856,205.260 ± 36.669
+semillas,"42, 43, 44","42, 43, 44","42, 43, 44"

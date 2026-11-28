@@ -1,0 +1,60 @@
+{
+  "categorias": [
+    "Mobiliario",
+    "Suministros de oficina",
+    "Tecnología"
+  ],
+  "cat_sub": {
+    "Mobiliario": [
+      "Decoración",
+      "Libreros",
+      "Mesas",
+      "Sillas"
+    ],
+    "Suministros de oficina": [
+      "Almacenamiento",
+      "Arte",
+      "Carpetas",
+      "Electrodomésticos",
+      "Etiquetas",
+      "Insumos",
+      "Papel",
+      "Sobres",
+      "Sujetadores"
+    ],
+    "Tecnología": [
+      "Accesorios",
+      "Copiadoras",
+      "Máquinas",
+      "Teléfonos"
+    ]
+  },
+  "rango_precio": {
+    "Mobiliario": [
+      1.74,
+      880.98
+    ],
+    "Suministros de oficina": [
+      1.14,
+      1889.99
+    ],
+    "Tecnología": [
+      0.99,
+      3999.99
+    ]
+  },
+  "descuento_max": 0.8,
+  "epocas": 300,
+  "batch": 100,
+  "filas_train": 8155,
+  "filas_test": 2039,
+  "segundos_entrenamiento": 1227.8,
+  "dim_datos": 75,
+  "dim_cond": 65,
+  "params_generador": 218838,
+  "params_discriminador": 424705,
+  "modos_precio": 9,
+  "dispositivo": "cpu",
+  "cpu": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+  "torch": "2.15.0+cpu"
+}

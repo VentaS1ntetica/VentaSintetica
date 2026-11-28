@@ -1,0 +1,41 @@
+[03:54] Base jerárquica · semilla 42 ...
+  reglas 100.0 % · TVD pares 0.085 · TSTR F1 0.520
+[03:54] Base jerárquica · semilla 43 ...
+  reglas 100.0 % · TVD pares 0.088 · TSTR F1 0.497
+[03:54] Base jerárquica · semilla 44 ...
+  reglas 100.0 % · TVD pares 0.083 · TSTR F1 0.512
+[03:54] CTGAN · semilla 42 ...
+  reglas 93.9 % · TVD pares 0.175 · TSTR F1 0.482
+[03:54] CTGAN · semilla 43 ...
+  reglas 92.7 % · TVD pares 0.209 · TSTR F1 0.482
+[04:06] CTGAN · semilla 44 ...
+  reglas 92.1 % · TVD pares 0.180 · TSTR F1 0.472
+[04:17] TVAE · semilla 42 ...
+  reglas 95.7 % · TVD pares 0.162 · TSTR F1 0.447
+[04:17] TVAE · semilla 43 ...
+  reglas 96.0 % · TVD pares 0.134 · TSTR F1 0.475
+[04:20] TVAE · semilla 44 ...
+  reglas 94.6 % · TVD pares 0.139 · TSTR F1 0.499
+
+=== ROBUSTEZ: media ± desviación entre semillas de ENTRENAMIENTO (evaluado en test) ===
+                                     Base jerárquica             CTGAN              TVAE
+cumple_todas_las_reglas_%            100.000 ± 0.000    92.872 ± 0.921    95.439 ± 0.742
+KS precio por categoría ↓              0.047 ± 0.008     0.093 ± 0.021     0.082 ± 0.017
+Error rel. precio mediano/subcat. ↓    0.125 ± 0.008     0.253 ± 0.020     0.262 ± 0.035
+TVD marginales (7 col.) ↓              0.032 ± 0.002     0.108 ± 0.012     0.071 ± 0.010
+TVD relaciones entre pares (21) ↓      0.085 ± 0.003     0.188 ± 0.018     0.145 ± 0.015
+TSTR F1 categoría ↑                    0.510 ± 0.012     0.478 ± 0.005     0.474 ± 0.026
+TSTR R² log(precio) ↑                  0.486 ± 0.003     0.443 ± 0.016     0.467 ± 0.006
+DCR ratio (≈1 ideal; ≪1 memoriza)      1.000 ± 0.000     1.004 ± 0.001     1.000 ± 0.000
+Segundos de entrenamiento              0.000 ± 0.000  699.510 ± 13.856  205.260 ± 36.669
+semillas                                  42, 43, 44        42, 43, 44        42, 43, 44
+
+=== CTGAN vs TVAE: ¿diferencia real o ruido? (|dif. de medias| > 2 × error estándar) ===
+  cumple_todas_las_reglas_%                CTGAN−TVAE = -2.567   ruido ≈ 0.683   → diferencia clara
+  KS precio por categoría ↓                CTGAN−TVAE = +0.011   ruido ≈ 0.015   → empate (dentro del ruido)
+  Error rel. precio mediano/subcat. ↓      CTGAN−TVAE = -0.010   ruido ≈ 0.024   → empate (dentro del ruido)
+  TVD marginales (7 col.) ↓                CTGAN−TVAE = +0.037   ruido ≈ 0.009   → diferencia clara
+  TVD relaciones entre pares (21) ↓        CTGAN−TVAE = +0.043   ruido ≈ 0.014   → diferencia clara
+  TSTR F1 categoría ↑                      CTGAN−TVAE = +0.005   ruido ≈ 0.015   → empate (dentro del ruido)
+  TSTR R² log(precio) ↑                    CTGAN−TVAE = -0.024   ruido ≈ 0.010   → diferencia clara
+  DCR ratio (≈1 ideal; ≪1 memoriza)        CTGAN−TVAE = +0.004   ruido ≈ 0.001   → diferencia clara

@@ -1,0 +1,470 @@
+﻿id_venta,fecha,categoria,subcategoria,precio_unitario,cantidad,descuento,modalidad_envio,segmento,subtotal,es_sintetico
+V-00001,2026-10-24,Tecnología,Máquinas,32.4,1,0.0,Segunda clase,Corporativo,32.4,sí
+V-00002,2026-08-14,Tecnología,Accesorios,646.22,2,0.3,Estándar,Corporativo,904.71,sí
+V-00003,2026-06-26,Tecnología,Máquinas,24.61,8,0.0,Mismo día,Consumidor,196.88,sí
+V-00004,2026-01-22,Tecnología,Accesorios,45.18,2,0.0,Estándar,Consumidor,90.36,sí
+V-00005,2026-09-03,Tecnología,Accesorios,513.38,2,0.0,Mismo día,Consumidor,1026.76,sí
+V-00006,2026-04-30,Tecnología,Copiadoras,33.59,2,0.2,Segunda clase,Oficina en casa,53.74,sí
+V-00007,2026-09-23,Tecnología,Accesorios,920.99,4,0.3,Primera clase,Consumidor,2578.77,sí
+V-00008,2026-12-25,Tecnología,Máquinas,1261.01,4,0.0,Segunda clase,Corporativo,5044.04,sí
+V-00009,2026-11-04,Tecnología,Teléfonos,29.49,8,0.0,Segunda clase,Oficina en casa,235.92,sí
+V-00010,2026-12-14,Tecnología,Accesorios,26.33,4,0.0,Segunda clase,Corporativo,105.32,sí
+V-00011,2026-05-12,Tecnología,Máquinas,33.45,4,0.0,Mismo día,Oficina en casa,133.8,sí
+V-00012,2026-08-29,Tecnología,Copiadoras,45.78,1,0.5,Estándar,Consumidor,22.89,sí
+V-00013,2026-07-20,Tecnología,Accesorios,23.05,2,0.2,Estándar,Consumidor,36.88,sí
+V-00014,2026-01-26,Tecnología,Máquinas,27.37,2,0.0,Estándar,Corporativo,54.74,sí
+V-00015,2026-08-14,Tecnología,Teléfonos,2219.24,7,0.0,Mismo día,Corporativo,15534.68,sí
+V-00016,2026-04-07,Tecnología,Accesorios,39.57,4,0.0,Estándar,Corporativo,158.28,sí
+V-00017,2026-08-18,Tecnología,Accesorios,494.73,4,0.0,Estándar,Corporativo,1978.92,sí
+V-00018,2026-04-02,Tecnología,Máquinas,24.98,1,0.0,Estándar,Corporativo,24.98,sí
+V-00019,2026-09-25,Tecnología,Accesorios,9.03,1,0.0,Estándar,Corporativo,9.03,sí
+V-00020,2026-02-18,Tecnología,Máquinas,746.5,5,0.0,Mismo día,Consumidor,3732.5,sí
+V-00021,2026-06-23,Tecnología,Copiadoras,6.3,1,0.0,Segunda clase,Oficina en casa,6.3,sí
+V-00022,2026-03-11,Tecnología,Teléfonos,47.36,3,0.0,Estándar,Consumidor,142.08,sí
+V-00023,2026-05-31,Tecnología,Teléfonos,33.88,7,0.2,Primera clase,Oficina en casa,189.73,sí
+V-00024,2026-06-27,Tecnología,Accesorios,19.02,2,0.0,Estándar,Consumidor,38.04,sí
+V-00025,2026-08-25,Tecnología,Accesorios,20.71,1,0.0,Estándar,Corporativo,20.71,sí
+V-00026,2026-12-07,Tecnología,Accesorios,30.4,1,0.0,Estándar,Consumidor,30.4,sí
+V-00027,2026-09-15,Tecnología,Teléfonos,1864.37,1,0.0,Mismo día,Corporativo,1864.37,sí
+V-00028,2026-10-02,Tecnología,Máquinas,57.49,1,0.0,Estándar,Corporativo,57.49,sí
+V-00029,2026-08-05,Tecnología,Accesorios,286.37,1,0.0,Estándar,Consumidor,286.37,sí
+V-00030,2026-03-22,Tecnología,Accesorios,150.25,3,0.0,Segunda clase,Oficina en casa,450.75,sí
+V-00031,2026-01-24,Tecnología,Accesorios,188.34,1,0.3,Estándar,Consumidor,131.84,sí
+V-00032,2026-12-30,Tecnología,Teléfonos,48.54,4,0.0,Estándar,Consumidor,194.16,sí
+V-00033,2026-04-10,Tecnología,Teléfonos,191.15,9,0.0,Segunda clase,Corporativo,1720.35,sí
+V-00034,2026-05-12,Tecnología,Accesorios,73.97,2,0.0,Estándar,Corporativo,147.94,sí
+V-00035,2026-10-15,Tecnología,Accesorios,1019.93,8,0.0,Estándar,Consumidor,8159.44,sí
+V-00036,2026-11-06,Tecnología,Copiadoras,37.94,2,0.0,Estándar,Oficina en casa,75.88,sí
+V-00037,2026-12-05,Tecnología,Accesorios,85.67,9,0.3,Mismo día,Corporativo,539.72,sí
+V-00038,2026-06-15,Tecnología,Accesorios,455.07,2,0.0,Estándar,Corporativo,910.14,sí
+V-00039,2026-12-08,Tecnología,Copiadoras,1657.96,2,0.0,Segunda clase,Corporativo,3315.92,sí
+V-00040,2026-12-21,Tecnología,Máquinas,45.61,3,0.0,Estándar,Consumidor,136.83,sí
+V-00041,2026-05-14,Tecnología,Accesorios,127.6,6,0.2,Estándar,Corporativo,612.48,sí
+V-00042,2026-11-25,Tecnología,Accesorios,39.57,1,0.0,Estándar,Oficina en casa,39.57,sí
+V-00043,2026-11-22,Tecnología,Máquinas,25.74,2,0.1,Segunda clase,Corporativo,46.33,sí
+V-00044,2026-08-10,Tecnología,Máquinas,1585.78,1,0.0,Estándar,Consumidor,1585.78,sí
+V-00045,2026-11-25,Tecnología,Accesorios,131.79,4,0.0,Estándar,Consumidor,527.16,sí
+V-00046,2026-11-25,Tecnología,Accesorios,656.7,1,0.0,Estándar,Oficina en casa,656.7,sí
+V-00047,2026-04-12,Tecnología,Accesorios,27.23,1,0.0,Estándar,Consumidor,27.23,sí
+V-00048,2026-10-09,Tecnología,Máquinas,13.9,6,0.0,Estándar,Corporativo,83.4,sí
+V-00049,2026-06-21,Tecnología,Accesorios,817.62,6,0.0,Estándar,Oficina en casa,4905.72,sí
+V-00050,2026-11-05,Tecnología,Teléfonos,486.56,1,0.0,Estándar,Corporativo,486.56,sí
+V-00051,2026-12-07,Tecnología,Accesorios,951.4,1,0.5,Mismo día,Consumidor,475.7,sí
+V-00052,2026-09-01,Tecnología,Copiadoras,1327.37,6,0.0,Segunda clase,Oficina en casa,7964.22,sí
+V-00053,2026-06-24,Tecnología,Máquinas,439.77,2,0.0,Estándar,Consumidor,879.54,sí
+V-00054,2026-04-20,Tecnología,Accesorios,1472.34,2,0.0,Estándar,Corporativo,2944.68,sí
+V-00055,2026-12-22,Tecnología,Accesorios,44.76,1,0.0,Segunda clase,Consumidor,44.76,sí
+V-00056,2026-12-25,Tecnología,Máquinas,50.96,6,0.7,Estándar,Oficina en casa,91.73,sí
+V-00057,2026-04-14,Tecnología,Máquinas,63.43,2,0.0,Estándar,Consumidor,126.86,sí
+V-00058,2026-03-18,Tecnología,Accesorios,83.36,1,0.0,Estándar,Consumidor,83.36,sí
+V-00059,2026-12-05,Tecnología,Copiadoras,12.11,1,0.0,Segunda clase,Consumidor,12.11,sí
+V-00060,2026-02-04,Tecnología,Copiadoras,540.29,3,0.0,Estándar,Corporativo,1620.87,sí
+V-00061,2026-10-21,Tecnología,Teléfonos,831.41,1,0.0,Mismo día,Consumidor,831.41,sí
+V-00062,2026-03-15,Tecnología,Teléfonos,22.79,3,0.0,Mismo día,Oficina en casa,68.37,sí
+V-00063,2026-11-17,Tecnología,Teléfonos,55.27,8,0.0,Estándar,Corporativo,442.16,sí
+V-00064,2026-06-23,Tecnología,Teléfonos,33.56,2,0.2,Segunda clase,Oficina en casa,53.7,sí
+V-00065,2026-03-20,Tecnología,Accesorios,27.93,3,0.0,Segunda clase,Consumidor,83.79,sí
+V-00066,2026-10-18,Tecnología,Máquinas,37.39,2,0.0,Segunda clase,Consumidor,74.78,sí
+V-00067,2026-12-18,Tecnología,Accesorios,91.53,3,0.0,Primera clase,Consumidor,274.59,sí
+V-00068,2026-10-10,Tecnología,Teléfonos,102.63,1,0.3,Segunda clase,Oficina en casa,71.84,sí
+V-00069,2026-06-01,Tecnología,Teléfonos,38.31,2,0.0,Segunda clase,Consumidor,76.62,sí
+V-00070,2026-11-14,Tecnología,Accesorios,951.61,7,0.0,Primera clase,Consumidor,6661.27,sí
+V-00071,2026-03-07,Tecnología,Teléfonos,42.18,3,0.0,Primera clase,Corporativo,126.54,sí
+V-00072,2026-11-13,Tecnología,Teléfonos,1448.26,3,0.0,Estándar,Consumidor,4344.78,sí
+V-00073,2026-12-27,Tecnología,Accesorios,1160.34,2,0.0,Estándar,Consumidor,2320.68,sí
+V-00074,2026-11-08,Tecnología,Accesorios,9.54,7,0.0,Estándar,Corporativo,66.78,sí
+V-00075,2026-12-02,Tecnología,Accesorios,1832.29,5,0.0,Estándar,Consumidor,9161.45,sí
+V-00076,2026-04-09,Tecnología,Accesorios,783.65,1,0.0,Estándar,Consumidor,783.65,sí
+V-00077,2026-08-10,Tecnología,Máquinas,30.14,2,0.0,Estándar,Consumidor,60.28,sí
+V-00078,2026-10-21,Tecnología,Máquinas,25.83,2,0.0,Estándar,Corporativo,51.66,sí
+V-00079,2026-02-16,Tecnología,Accesorios,42.84,8,0.4,Estándar,Corporativo,205.63,sí
+V-00080,2026-06-24,Tecnología,Copiadoras,27.03,2,0.2,Estándar,Oficina en casa,43.25,sí
+V-00081,2026-06-20,Tecnología,Máquinas,646.95,5,0.0,Estándar,Corporativo,3234.75,sí
+V-00082,2026-12-13,Tecnología,Accesorios,39.23,3,0.5,Estándar,Consumidor,58.84,sí
+V-00083,2026-05-26,Tecnología,Copiadoras,105.5,2,0.0,Estándar,Corporativo,211.0,sí
+V-00084,2026-12-06,Tecnología,Máquinas,1171.11,4,0.0,Estándar,Consumidor,4684.44,sí
+V-00085,2026-05-01,Tecnología,Máquinas,15.48,1,0.0,Segunda clase,Consumidor,15.48,sí
+V-00086,2026-06-03,Tecnología,Máquinas,910.59,1,0.2,Estándar,Corporativo,728.47,sí
+V-00087,2026-05-23,Tecnología,Máquinas,38.66,7,0.0,Segunda clase,Corporativo,270.62,sí
+V-00088,2026-12-15,Tecnología,Accesorios,28.55,2,0.0,Mismo día,Consumidor,57.1,sí
+V-00089,2026-11-05,Tecnología,Accesorios,156.33,1,0.4,Estándar,Consumidor,93.8,sí
+V-00090,2026-01-16,Tecnología,Teléfonos,110.25,4,0.0,Primera clase,Consumidor,441.0,sí
+V-00091,2026-03-05,Tecnología,Accesorios,27.09,1,0.0,Estándar,Consumidor,27.09,sí
+V-00092,2026-07-22,Tecnología,Copiadoras,1096.61,2,0.2,Segunda clase,Consumidor,1754.58,sí
+V-00093,2026-11-14,Tecnología,Máquinas,1074.51,2,0.0,Segunda clase,Corporativo,2149.02,sí
+V-00094,2026-04-12,Tecnología,Teléfonos,12.92,3,0.0,Estándar,Corporativo,38.76,sí
+V-00095,2026-08-10,Tecnología,Máquinas,57.84,2,0.4,Primera clase,Corporativo,69.41,sí
+V-00096,2026-11-19,Tecnología,Accesorios,1504.78,3,0.0,Estándar,Oficina en casa,4514.34,sí
+V-00097,2026-08-12,Tecnología,Copiadoras,29.99,1,0.0,Estándar,Consumidor,29.99,sí
+V-00098,2026-03-03,Tecnología,Teléfonos,275.72,2,0.0,Segunda clase,Consumidor,551.44,sí
+V-00099,2026-01-04,Tecnología,Máquinas,198.76,8,0.0,Estándar,Corporativo,1590.08,sí
+V-00100,2026-12-30,Tecnología,Máquinas,337.84,1,0.0,Estándar,Corporativo,337.84,sí
+V-00101,2026-11-28,Tecnología,Accesorios,30.99,1,0.4,Mismo día,Consumidor,18.59,sí
+V-00102,2026-04-21,Tecnología,Máquinas,46.28,2,0.0,Primera clase,Consumidor,92.56,sí
+V-00103,2026-10-09,Tecnología,Teléfonos,15.0,4,0.0,Estándar,Oficina en casa,60.0,sí
+V-00104,2026-09-30,Tecnología,Accesorios,78.85,3,0.0,Estándar,Corporativo,236.55,sí
+V-00105,2026-07-25,Tecnología,Teléfonos,1065.27,6,0.0,Estándar,Corporativo,6391.62,sí
+V-00106,2026-07-23,Tecnología,Teléfonos,35.66,1,0.0,Primera clase,Oficina en casa,35.66,sí
+V-00107,2026-06-14,Tecnología,Máquinas,55.98,1,0.0,Primera clase,Corporativo,55.98,sí
+V-00108,2026-01-09,Tecnología,Máquinas,148.65,9,0.1,Estándar,Oficina en casa,1204.06,sí
+V-00109,2026-06-03,Tecnología,Accesorios,29.0,7,0.0,Segunda clase,Corporativo,203.0,sí
+V-00110,2026-09-28,Tecnología,Teléfonos,36.91,2,0.3,Estándar,Corporativo,51.67,sí
+V-00111,2026-11-14,Tecnología,Copiadoras,1259.0,8,0.0,Estándar,Oficina en casa,10072.0,sí
+V-00112,2026-12-07,Tecnología,Accesorios,28.39,2,0.0,Estándar,Consumidor,56.78,sí
+V-00113,2026-12-10,Tecnología,Accesorios,21.78,4,0.0,Estándar,Corporativo,87.12,sí
+V-00114,2026-11-18,Tecnología,Máquinas,65.25,4,0.0,Estándar,Consumidor,261.0,sí
+V-00115,2026-01-06,Tecnología,Copiadoras,1138.58,1,0.0,Segunda clase,Corporativo,1138.58,sí
+V-00116,2026-06-26,Tecnología,Accesorios,23.44,4,0.0,Segunda clase,Consumidor,93.76,sí
+V-00117,2026-11-23,Tecnología,Accesorios,80.0,4,0.0,Segunda clase,Consumidor,320.0,sí
+V-00118,2026-09-22,Tecnología,Accesorios,9.76,2,0.0,Estándar,Consumidor,19.52,sí
+V-00119,2026-08-14,Tecnología,Teléfonos,60.55,1,0.0,Mismo día,Consumidor,60.55,sí
+V-00120,2026-05-20,Tecnología,Copiadoras,268.85,5,0.1,Estándar,Corporativo,1209.82,sí
+V-00121,2026-09-18,Tecnología,Máquinas,39.84,2,0.2,Estándar,Oficina en casa,63.74,sí
+V-00122,2026-12-21,Tecnología,Máquinas,26.58,4,0.0,Segunda clase,Consumidor,106.32,sí
+V-00123,2026-08-03,Tecnología,Accesorios,137.46,9,0.0,Segunda clase,Corporativo,1237.14,sí
+V-00124,2026-04-13,Tecnología,Máquinas,15.94,2,0.0,Segunda clase,Consumidor,31.88,sí
+V-00125,2026-08-02,Tecnología,Teléfonos,1039.79,4,0.0,Segunda clase,Consumidor,4159.16,sí
+V-00126,2026-03-16,Tecnología,Accesorios,1790.1,3,0.2,Primera clase,Consumidor,4296.24,sí
+V-00127,2026-06-10,Tecnología,Accesorios,26.2,1,0.1,Estándar,Oficina en casa,23.58,sí
+V-00128,2026-07-05,Tecnología,Máquinas,57.98,3,0.0,Estándar,Corporativo,173.94,sí
+V-00129,2026-09-04,Tecnología,Accesorios,34.19,8,0.2,Primera clase,Corporativo,218.82,sí
+V-00130,2026-12-19,Tecnología,Máquinas,36.83,7,0.0,Estándar,Consumidor,257.81,sí
+V-00131,2026-11-06,Tecnología,Accesorios,969.42,2,0.0,Estándar,Consumidor,1938.84,sí
+V-00132,2026-11-28,Tecnología,Máquinas,179.24,9,0.0,Estándar,Corporativo,1613.16,sí
+V-00133,2026-08-19,Tecnología,Accesorios,612.13,3,0.0,Segunda clase,Corporativo,1836.39,sí
+V-00134,2026-10-11,Tecnología,Accesorios,844.49,5,0.2,Primera clase,Corporativo,3377.96,sí
+V-00135,2026-09-18,Tecnología,Accesorios,842.62,2,0.1,Segunda clase,Consumidor,1516.72,sí
+V-00136,2026-08-01,Tecnología,Accesorios,35.83,2,0.0,Primera clase,Oficina en casa,71.66,sí
+V-00137,2026-10-30,Tecnología,Copiadoras,85.02,1,0.7,Primera clase,Corporativo,25.51,sí
+V-00138,2026-02-14,Tecnología,Teléfonos,34.28,4,0.0,Segunda clase,Consumidor,137.12,sí
+V-00139,2026-09-24,Tecnología,Accesorios,90.35,2,0.0,Mismo día,Corporativo,180.7,sí
+V-00140,2026-06-03,Tecnología,Accesorios,30.9,7,0.1,Mismo día,Corporativo,194.67,sí
+V-00141,2026-12-16,Tecnología,Teléfonos,291.36,9,0.0,Estándar,Corporativo,2622.24,sí
+V-00142,2026-02-14,Tecnología,Accesorios,914.11,4,0.3,Estándar,Consumidor,2559.51,sí
+V-00143,2026-11-29,Tecnología,Copiadoras,24.36,2,0.0,Estándar,Consumidor,48.72,sí
+V-00144,2026-09-18,Tecnología,Máquinas,35.75,3,0.0,Estándar,Oficina en casa,107.25,sí
+V-00145,2026-12-15,Tecnología,Teléfonos,2288.5,7,0.0,Segunda clase,Consumidor,16019.5,sí
+V-00146,2026-11-09,Tecnología,Accesorios,13.49,2,0.0,Mismo día,Consumidor,26.98,sí
+V-00147,2026-12-11,Tecnología,Accesorios,35.65,4,0.0,Estándar,Consumidor,142.6,sí
+V-00148,2026-02-15,Tecnología,Accesorios,1671.27,1,0.8,Estándar,Corporativo,334.25,sí
+V-00149,2026-10-14,Tecnología,Accesorios,18.12,2,0.0,Segunda clase,Corporativo,36.24,sí
+V-00150,2026-08-01,Tecnología,Teléfonos,56.96,2,0.0,Estándar,Consumidor,113.92,sí
+V-00151,2026-09-25,Tecnología,Accesorios,37.71,2,0.3,Segunda clase,Corporativo,52.79,sí
+V-00152,2026-01-28,Tecnología,Máquinas,1478.62,7,0.2,Segunda clase,Corporativo,8280.27,sí
+V-00153,2026-04-05,Tecnología,Accesorios,59.01,4,0.0,Estándar,Consumidor,236.04,sí
+V-00154,2026-11-17,Tecnología,Accesorios,10.19,1,0.0,Segunda clase,Consumidor,10.19,sí
+V-00155,2026-12-04,Tecnología,Accesorios,111.11,2,0.0,Segunda clase,Corporativo,222.22,sí
+V-00156,2026-05-21,Tecnología,Accesorios,62.51,2,0.0,Estándar,Consumidor,125.02,sí
+V-00157,2026-08-09,Tecnología,Teléfonos,119.41,4,0.8,Segunda clase,Corporativo,95.53,sí
+V-00158,2026-09-20,Tecnología,Máquinas,40.14,1,0.8,Primera clase,Corporativo,8.03,sí
+V-00159,2026-12-23,Tecnología,Máquinas,56.31,6,0.0,Segunda clase,Oficina en casa,337.86,sí
+V-00160,2026-02-22,Tecnología,Copiadoras,26.13,1,0.0,Estándar,Oficina en casa,26.13,sí
+V-00161,2026-12-04,Tecnología,Máquinas,1320.61,2,0.0,Primera clase,Corporativo,2641.22,sí
+V-00162,2026-03-29,Tecnología,Máquinas,657.47,6,0.0,Segunda clase,Corporativo,3944.82,sí
+V-00163,2026-12-08,Tecnología,Accesorios,2257.81,6,0.0,Primera clase,Corporativo,13546.86,sí
+V-00164,2026-10-02,Tecnología,Teléfonos,18.38,6,0.0,Mismo día,Corporativo,110.28,sí
+V-00165,2026-11-17,Tecnología,Accesorios,443.23,6,0.0,Mismo día,Consumidor,2659.38,sí
+V-00166,2026-05-12,Tecnología,Copiadoras,161.52,6,0.0,Estándar,Corporativo,969.12,sí
+V-00167,2026-02-24,Tecnología,Accesorios,23.33,4,0.0,Mismo día,Consumidor,93.32,sí
+V-00168,2026-10-26,Tecnología,Accesorios,21.19,2,0.0,Estándar,Corporativo,42.38,sí
+V-00169,2026-02-09,Tecnología,Accesorios,25.66,1,0.0,Estándar,Oficina en casa,25.66,sí
+V-00170,2026-07-30,Tecnología,Teléfonos,19.33,1,0.0,Estándar,Consumidor,19.33,sí
+V-00171,2026-11-09,Tecnología,Teléfonos,1129.35,1,0.0,Estándar,Oficina en casa,1129.35,sí
+V-00172,2026-10-16,Tecnología,Accesorios,178.46,1,0.0,Estándar,Corporativo,178.46,sí
+V-00173,2026-11-08,Tecnología,Teléfonos,1761.14,1,0.0,Segunda clase,Corporativo,1761.14,sí
+V-00174,2026-03-30,Tecnología,Máquinas,31.78,1,0.0,Estándar,Corporativo,31.78,sí
+V-00175,2026-09-05,Tecnología,Máquinas,100.73,8,0.0,Segunda clase,Corporativo,805.84,sí
+V-00176,2026-09-02,Tecnología,Accesorios,521.96,1,0.0,Segunda clase,Corporativo,521.96,sí
+V-00177,2026-11-14,Tecnología,Copiadoras,31.55,1,0.0,Estándar,Corporativo,31.55,sí
+V-00178,2026-03-31,Tecnología,Teléfonos,27.96,3,0.2,Segunda clase,Consumidor,67.1,sí
+V-00179,2026-07-28,Tecnología,Copiadoras,30.38,1,0.3,Estándar,Consumidor,21.27,sí
+V-00180,2026-06-23,Tecnología,Accesorios,37.74,2,0.0,Segunda clase,Oficina en casa,75.48,sí
+V-00181,2026-11-27,Tecnología,Accesorios,29.75,3,0.0,Estándar,Consumidor,89.25,sí
+V-00182,2026-11-27,Tecnología,Accesorios,14.23,6,0.0,Estándar,Consumidor,85.38,sí
+V-00183,2026-12-17,Tecnología,Teléfonos,26.23,4,0.0,Estándar,Oficina en casa,104.92,sí
+V-00184,2026-04-10,Tecnología,Copiadoras,25.26,4,0.0,Estándar,Corporativo,101.04,sí
+V-00185,2026-09-24,Tecnología,Copiadoras,45.81,1,0.0,Estándar,Oficina en casa,45.81,sí
+V-00186,2026-07-21,Tecnología,Accesorios,2159.6,6,0.3,Estándar,Corporativo,9070.32,sí
+V-00187,2026-11-12,Tecnología,Máquinas,18.62,4,0.0,Segunda clase,Oficina en casa,74.48,sí
+V-00188,2026-08-03,Tecnología,Máquinas,48.51,2,0.2,Estándar,Corporativo,77.62,sí
+V-00189,2026-04-23,Tecnología,Máquinas,1410.5,5,0.0,Estándar,Consumidor,7052.5,sí
+V-00190,2026-07-09,Tecnología,Accesorios,64.87,2,0.4,Estándar,Consumidor,77.84,sí
+V-00191,2026-03-30,Tecnología,Copiadoras,2046.35,8,0.0,Segunda clase,Corporativo,16370.8,sí
+V-00192,2026-02-07,Tecnología,Teléfonos,21.27,1,0.0,Estándar,Corporativo,21.27,sí
+V-00193,2026-12-04,Tecnología,Accesorios,34.61,2,0.4,Segunda clase,Corporativo,41.53,sí
+V-00194,2026-07-26,Tecnología,Accesorios,1195.93,1,0.3,Primera clase,Corporativo,837.15,sí
+V-00195,2026-09-05,Tecnología,Accesorios,451.18,1,0.0,Estándar,Oficina en casa,451.18,sí
+V-00196,2026-09-06,Tecnología,Máquinas,29.18,1,0.0,Estándar,Corporativo,29.18,sí
+V-00197,2026-09-18,Tecnología,Accesorios,1775.95,2,0.0,Estándar,Consumidor,3551.9,sí
+V-00198,2026-11-27,Tecnología,Máquinas,53.17,2,0.0,Estándar,Corporativo,106.34,sí
+V-00199,2026-07-07,Tecnología,Copiadoras,102.39,3,0.0,Segunda clase,Corporativo,307.17,sí
+V-00200,2026-10-10,Tecnología,Accesorios,64.76,1,0.0,Segunda clase,Corporativo,64.76,sí
+V-00201,2026-11-24,Tecnología,Accesorios,35.22,2,0.1,Estándar,Consumidor,63.4,sí
+V-00202,2026-11-30,Tecnología,Accesorios,40.52,3,0.3,Estándar,Corporativo,85.09,sí
+V-00203,2026-04-16,Tecnología,Accesorios,1045.6,3,0.7,Estándar,Oficina en casa,941.04,sí
+V-00204,2026-12-05,Tecnología,Máquinas,1307.97,2,0.4,Estándar,Oficina en casa,1569.56,sí
+V-00205,2026-02-01,Tecnología,Teléfonos,18.57,3,0.3,Estándar,Consumidor,39.0,sí
+V-00206,2026-01-08,Tecnología,Teléfonos,17.3,5,0.7,Estándar,Consumidor,25.95,sí
+V-00207,2026-08-05,Tecnología,Accesorios,58.12,2,0.1,Segunda clase,Corporativo,104.62,sí
+V-00208,2026-12-22,Tecnología,Accesorios,26.92,4,0.0,Mismo día,Consumidor,107.68,sí
+V-00209,2026-04-04,Tecnología,Accesorios,192.36,1,0.0,Estándar,Oficina en casa,192.36,sí
+V-00210,2026-01-16,Tecnología,Accesorios,14.4,9,0.2,Primera clase,Corporativo,103.68,sí
+V-00211,2026-02-20,Tecnología,Copiadoras,42.48,3,0.0,Estándar,Oficina en casa,127.44,sí
+V-00212,2026-09-18,Tecnología,Accesorios,36.03,7,0.0,Primera clase,Consumidor,252.21,sí
+V-00213,2026-11-06,Tecnología,Teléfonos,340.94,1,0.4,Estándar,Consumidor,204.56,sí
+V-00214,2026-12-25,Tecnología,Teléfonos,25.6,2,0.0,Estándar,Oficina en casa,51.2,sí
+V-00215,2026-09-22,Tecnología,Accesorios,49.6,2,0.0,Mismo día,Corporativo,99.2,sí
+V-00216,2026-09-23,Tecnología,Copiadoras,772.16,2,0.0,Mismo día,Corporativo,1544.32,sí
+V-00217,2026-06-04,Tecnología,Máquinas,330.74,5,0.0,Estándar,Consumidor,1653.7,sí
+V-00218,2026-06-04,Tecnología,Accesorios,23.55,2,0.7,Segunda clase,Consumidor,14.13,sí
+V-00219,2026-03-29,Tecnología,Máquinas,1401.55,2,0.0,Mismo día,Consumidor,2803.1,sí
+V-00220,2026-05-13,Tecnología,Accesorios,9.87,3,0.0,Mismo día,Consumidor,29.61,sí
+V-00221,2026-12-10,Tecnología,Accesorios,12.17,2,0.0,Estándar,Oficina en casa,24.34,sí
+V-00222,2026-05-16,Tecnología,Teléfonos,62.8,3,0.0,Mismo día,Consumidor,188.4,sí
+V-00223,2026-01-21,Tecnología,Accesorios,67.44,3,0.0,Estándar,Consumidor,202.32,sí
+V-00224,2026-12-30,Tecnología,Máquinas,30.09,2,0.0,Mismo día,Corporativo,60.18,sí
+V-00225,2026-07-09,Tecnología,Accesorios,2211.92,2,0.0,Segunda clase,Consumidor,4423.84,sí
+V-00226,2026-12-29,Tecnología,Teléfonos,79.87,6,0.0,Primera clase,Oficina en casa,479.22,sí
+V-00227,2026-06-01,Tecnología,Accesorios,286.31,2,0.0,Primera clase,Corporativo,572.62,sí
+V-00228,2026-08-18,Tecnología,Teléfonos,14.56,6,0.0,Estándar,Consumidor,87.36,sí
+V-00229,2026-06-20,Tecnología,Accesorios,37.42,2,0.0,Estándar,Consumidor,74.84,sí
+V-00230,2026-01-04,Tecnología,Accesorios,1362.81,2,0.0,Segunda clase,Corporativo,2725.62,sí
+V-00231,2026-05-05,Tecnología,Teléfonos,249.72,2,0.0,Estándar,Consumidor,499.44,sí
+V-00232,2026-09-13,Tecnología,Teléfonos,64.49,1,0.7,Primera clase,Corporativo,19.35,sí
+V-00233,2026-08-30,Tecnología,Accesorios,87.5,2,0.0,Segunda clase,Consumidor,175.0,sí
+V-00234,2026-11-18,Tecnología,Accesorios,564.49,3,0.3,Mismo día,Corporativo,1185.43,sí
+V-00235,2026-11-28,Tecnología,Teléfonos,508.57,2,0.0,Mismo día,Consumidor,1017.14,sí
+V-00236,2026-04-25,Tecnología,Accesorios,52.92,2,0.0,Mismo día,Consumidor,105.84,sí
+V-00237,2026-05-15,Tecnología,Accesorios,24.55,2,0.0,Estándar,Consumidor,49.1,sí
+V-00238,2026-11-24,Tecnología,Copiadoras,34.64,1,0.0,Estándar,Corporativo,34.64,sí
+V-00239,2026-03-01,Tecnología,Accesorios,52.19,3,0.0,Estándar,Consumidor,156.57,sí
+V-00240,2026-02-04,Tecnología,Accesorios,40.31,8,0.0,Estándar,Corporativo,322.48,sí
+V-00241,2026-01-26,Tecnología,Copiadoras,35.21,2,0.0,Estándar,Corporativo,70.42,sí
+V-00242,2026-06-24,Tecnología,Máquinas,12.94,2,0.0,Segunda clase,Corporativo,25.88,sí
+V-00243,2026-05-08,Tecnología,Accesorios,14.92,6,0.0,Estándar,Corporativo,89.52,sí
+V-00244,2026-03-17,Tecnología,Teléfonos,63.66,3,0.0,Estándar,Consumidor,190.98,sí
+V-00245,2026-02-17,Tecnología,Teléfonos,24.68,1,0.0,Estándar,Corporativo,24.68,sí
+V-00246,2026-03-27,Tecnología,Accesorios,35.59,2,0.0,Mismo día,Consumidor,71.18,sí
+V-00247,2026-11-19,Tecnología,Máquinas,34.58,2,0.0,Estándar,Consumidor,69.16,sí
+V-00248,2026-09-13,Tecnología,Copiadoras,322.43,4,0.0,Estándar,Consumidor,1289.72,sí
+V-00249,2026-01-12,Tecnología,Teléfonos,29.79,8,0.0,Estándar,Consumidor,238.32,sí
+V-00250,2026-03-14,Tecnología,Accesorios,58.19,1,0.0,Estándar,Oficina en casa,58.19,sí
+V-00251,2026-07-21,Tecnología,Máquinas,16.45,2,0.0,Estándar,Oficina en casa,32.9,sí
+V-00252,2026-11-27,Tecnología,Máquinas,49.42,1,0.0,Estándar,Corporativo,49.42,sí
+V-00253,2026-11-14,Tecnología,Accesorios,609.99,1,0.0,Mismo día,Oficina en casa,609.99,sí
+V-00254,2026-09-08,Tecnología,Copiadoras,31.24,3,0.0,Estándar,Oficina en casa,93.72,sí
+V-00255,2026-03-08,Tecnología,Accesorios,135.78,2,0.0,Mismo día,Oficina en casa,271.56,sí
+V-00256,2026-09-23,Tecnología,Accesorios,28.1,1,0.0,Estándar,Corporativo,28.1,sí
+V-00257,2026-07-26,Tecnología,Teléfonos,890.68,1,0.4,Segunda clase,Corporativo,534.41,sí
+V-00258,2026-12-04,Tecnología,Máquinas,1762.9,2,0.0,Estándar,Corporativo,3525.8,sí
+V-00259,2026-03-03,Tecnología,Accesorios,28.1,1,0.0,Estándar,Corporativo,28.1,sí
+V-00260,2026-11-18,Tecnología,Accesorios,28.14,1,0.7,Estándar,Consumidor,8.44,sí
+V-00261,2026-04-05,Tecnología,Accesorios,1325.45,2,0.2,Mismo día,Corporativo,2120.72,sí
+V-00262,2026-02-24,Tecnología,Máquinas,79.27,2,0.0,Mismo día,Corporativo,158.54,sí
+V-00263,2026-03-10,Tecnología,Teléfonos,152.07,2,0.0,Segunda clase,Corporativo,304.14,sí
+V-00264,2026-06-05,Tecnología,Accesorios,1387.56,3,0.0,Estándar,Corporativo,4162.68,sí
+V-00265,2026-06-28,Tecnología,Copiadoras,15.19,2,0.0,Estándar,Oficina en casa,30.38,sí
+V-00266,2026-06-05,Tecnología,Accesorios,7.92,3,0.0,Estándar,Corporativo,23.76,sí
+V-00267,2026-12-09,Tecnología,Accesorios,51.74,3,0.0,Estándar,Consumidor,155.22,sí
+V-00268,2026-09-05,Tecnología,Accesorios,19.02,1,0.0,Primera clase,Corporativo,19.02,sí
+V-00269,2026-10-04,Tecnología,Accesorios,32.67,3,0.0,Segunda clase,Corporativo,98.01,sí
+V-00270,2026-12-01,Tecnología,Accesorios,2042.46,7,0.3,Mismo día,Consumidor,10008.05,sí
+V-00271,2026-11-02,Tecnología,Accesorios,27.88,6,0.0,Estándar,Consumidor,167.28,sí
+V-00272,2026-11-06,Tecnología,Accesorios,1115.79,3,0.2,Segunda clase,Consumidor,2677.9,sí
+V-00273,2026-12-02,Tecnología,Copiadoras,9.05,9,0.0,Estándar,Consumidor,81.45,sí
+V-00274,2026-03-19,Tecnología,Accesorios,35.88,2,0.0,Estándar,Consumidor,71.76,sí
+V-00275,2026-12-22,Tecnología,Accesorios,1001.84,3,0.1,Estándar,Corporativo,2704.97,sí
+V-00276,2026-03-13,Tecnología,Máquinas,1110.69,3,0.0,Primera clase,Oficina en casa,3332.07,sí
+V-00277,2026-06-10,Tecnología,Accesorios,40.44,3,0.0,Estándar,Consumidor,121.32,sí
+V-00278,2026-06-16,Tecnología,Accesorios,19.01,2,0.0,Estándar,Corporativo,38.02,sí
+V-00279,2026-08-28,Tecnología,Teléfonos,28.92,3,0.0,Segunda clase,Consumidor,86.76,sí
+V-00280,2026-06-26,Tecnología,Teléfonos,34.25,3,0.8,Estándar,Oficina en casa,20.55,sí
+V-00281,2026-06-02,Tecnología,Accesorios,2273.45,1,0.8,Primera clase,Oficina en casa,454.69,sí
+V-00282,2026-05-06,Tecnología,Copiadoras,49.88,8,0.0,Estándar,Consumidor,399.04,sí
+V-00283,2026-09-08,Tecnología,Accesorios,94.95,3,0.0,Estándar,Corporativo,284.85,sí
+V-00284,2026-08-08,Tecnología,Máquinas,497.31,2,0.2,Segunda clase,Consumidor,795.7,sí
+V-00285,2026-08-18,Tecnología,Accesorios,30.52,2,0.2,Segunda clase,Corporativo,48.83,sí
+V-00286,2026-03-13,Tecnología,Accesorios,23.71,3,0.0,Estándar,Consumidor,71.13,sí
+V-00287,2026-03-02,Tecnología,Accesorios,56.67,2,0.2,Estándar,Oficina en casa,90.67,sí
+V-00288,2026-07-12,Tecnología,Accesorios,929.25,2,0.0,Primera clase,Corporativo,1858.5,sí
+V-00289,2026-10-17,Tecnología,Copiadoras,21.94,8,0.0,Estándar,Consumidor,175.52,sí
+V-00290,2026-12-04,Tecnología,Accesorios,171.72,3,0.0,Mismo día,Corporativo,515.16,sí
+V-00291,2026-06-26,Tecnología,Accesorios,187.7,1,0.3,Segunda clase,Corporativo,131.39,sí
+V-00292,2026-07-02,Tecnología,Máquinas,34.9,2,0.0,Estándar,Oficina en casa,69.8,sí
+V-00293,2026-03-29,Tecnología,Máquinas,1508.04,1,0.1,Estándar,Consumidor,1357.24,sí
+V-00294,2026-01-04,Tecnología,Accesorios,30.83,4,0.0,Mismo día,Consumidor,123.32,sí
+V-00295,2026-03-27,Tecnología,Accesorios,51.44,2,0.0,Mismo día,Consumidor,102.88,sí
+V-00296,2026-09-28,Tecnología,Copiadoras,17.0,2,0.0,Primera clase,Consumidor,34.0,sí
+V-00297,2026-12-31,Tecnología,Teléfonos,158.59,3,0.0,Segunda clase,Oficina en casa,475.77,sí
+V-00298,2026-12-25,Tecnología,Accesorios,22.18,7,0.0,Estándar,Corporativo,155.26,sí
+V-00299,2026-11-24,Tecnología,Teléfonos,49.52,3,0.0,Segunda clase,Consumidor,148.56,sí
+V-00300,2026-06-20,Tecnología,Máquinas,25.77,1,0.0,Estándar,Corporativo,25.77,sí
+V-00301,2026-11-24,Tecnología,Accesorios,26.85,4,0.0,Segunda clase,Consumidor,107.4,sí
+V-00302,2026-07-05,Tecnología,Accesorios,725.96,2,0.8,Estándar,Consumidor,290.38,sí
+V-00303,2026-01-17,Tecnología,Copiadoras,1640.93,6,0.0,Segunda clase,Consumidor,9845.58,sí
+V-00304,2026-10-16,Tecnología,Copiadoras,21.27,2,0.0,Segunda clase,Corporativo,42.54,sí
+V-00305,2026-09-26,Tecnología,Máquinas,64.62,2,0.5,Segunda clase,Consumidor,64.62,sí
+V-00306,2026-07-15,Tecnología,Accesorios,28.26,2,0.0,Estándar,Corporativo,56.52,sí
+V-00307,2026-02-11,Tecnología,Accesorios,2165.64,4,0.7,Mismo día,Corporativo,2598.77,sí
+V-00308,2026-10-20,Tecnología,Accesorios,33.08,1,0.0,Estándar,Corporativo,33.08,sí
+V-00309,2026-07-09,Tecnología,Máquinas,137.28,3,0.2,Primera clase,Corporativo,329.47,sí
+V-00310,2026-07-05,Tecnología,Copiadoras,292.38,2,0.0,Estándar,Consumidor,584.76,sí
+V-00311,2026-11-15,Tecnología,Máquinas,44.21,2,0.2,Segunda clase,Consumidor,70.74,sí
+V-00312,2026-12-13,Tecnología,Máquinas,13.01,1,0.0,Estándar,Consumidor,13.01,sí
+V-00313,2026-07-08,Tecnología,Copiadoras,64.17,1,0.0,Primera clase,Consumidor,64.17,sí
+V-00314,2026-03-12,Tecnología,Accesorios,2061.6,3,0.0,Estándar,Oficina en casa,6184.8,sí
+V-00315,2026-12-12,Tecnología,Accesorios,346.58,3,0.0,Estándar,Corporativo,1039.74,sí
+V-00316,2026-05-11,Tecnología,Máquinas,22.76,1,0.0,Estándar,Consumidor,22.76,sí
+V-00317,2026-11-12,Tecnología,Máquinas,49.24,2,0.3,Estándar,Corporativo,68.94,sí
+V-00318,2026-06-21,Tecnología,Máquinas,19.37,5,0.0,Estándar,Oficina en casa,96.85,sí
+V-00319,2026-08-10,Tecnología,Máquinas,42.64,2,0.2,Estándar,Consumidor,68.22,sí
+V-00320,2026-09-29,Tecnología,Accesorios,524.37,2,0.0,Primera clase,Oficina en casa,1048.74,sí
+V-00321,2026-12-29,Tecnología,Accesorios,44.68,1,0.0,Mismo día,Corporativo,44.68,sí
+V-00322,2026-09-15,Tecnología,Copiadoras,24.5,5,0.0,Primera clase,Oficina en casa,122.5,sí
+V-00323,2026-04-10,Tecnología,Copiadoras,16.39,1,0.0,Mismo día,Consumidor,16.39,sí
+V-00324,2026-06-17,Tecnología,Accesorios,40.05,2,0.0,Estándar,Consumidor,80.1,sí
+V-00325,2026-08-27,Tecnología,Teléfonos,48.26,1,0.1,Estándar,Oficina en casa,43.43,sí
+V-00326,2026-01-21,Tecnología,Accesorios,13.37,1,0.2,Segunda clase,Consumidor,10.7,sí
+V-00327,2026-07-25,Tecnología,Máquinas,189.99,2,0.3,Estándar,Consumidor,265.99,sí
+V-00328,2026-01-17,Tecnología,Máquinas,42.43,2,0.0,Segunda clase,Corporativo,84.86,sí
+V-00329,2026-12-20,Tecnología,Accesorios,136.6,1,0.0,Estándar,Oficina en casa,136.6,sí
+V-00330,2026-11-09,Tecnología,Máquinas,232.06,3,0.0,Estándar,Corporativo,696.18,sí
+V-00331,2026-03-23,Tecnología,Copiadoras,39.05,2,0.0,Estándar,Corporativo,78.1,sí
+V-00332,2026-10-07,Tecnología,Accesorios,36.04,2,0.0,Estándar,Corporativo,72.08,sí
+V-00333,2026-11-21,Tecnología,Accesorios,19.44,9,0.0,Mismo día,Consumidor,174.96,sí
+V-00334,2026-11-26,Tecnología,Accesorios,45.46,4,0.0,Segunda clase,Consumidor,181.84,sí
+V-00335,2026-03-05,Tecnología,Copiadoras,1752.33,4,0.0,Segunda clase,Corporativo,7009.32,sí
+V-00336,2026-09-19,Tecnología,Copiadoras,35.09,3,0.0,Estándar,Corporativo,105.27,sí
+V-00337,2026-07-03,Tecnología,Teléfonos,49.59,8,0.0,Estándar,Consumidor,396.72,sí
+V-00338,2026-05-23,Tecnología,Teléfonos,77.9,3,0.8,Primera clase,Consumidor,46.74,sí
+V-00339,2026-11-03,Tecnología,Accesorios,31.99,3,0.0,Estándar,Oficina en casa,95.97,sí
+V-00340,2026-11-29,Tecnología,Teléfonos,50.73,2,0.0,Estándar,Oficina en casa,101.46,sí
+V-00341,2026-11-05,Tecnología,Teléfonos,33.52,2,0.0,Estándar,Oficina en casa,67.04,sí
+V-00342,2026-02-27,Tecnología,Accesorios,13.78,1,0.0,Estándar,Consumidor,13.78,sí
+V-00343,2026-06-25,Tecnología,Teléfonos,1313.98,1,0.0,Primera clase,Consumidor,1313.98,sí
+V-00344,2026-08-19,Tecnología,Accesorios,35.96,1,0.2,Estándar,Corporativo,28.77,sí
+V-00345,2026-12-25,Tecnología,Accesorios,7.01,1,0.0,Mismo día,Corporativo,7.01,sí
+V-00346,2026-08-25,Tecnología,Máquinas,62.23,4,0.0,Segunda clase,Oficina en casa,248.92,sí
+V-00347,2026-03-30,Tecnología,Accesorios,14.44,8,0.4,Primera clase,Corporativo,69.31,sí
+V-00348,2026-08-08,Tecnología,Teléfonos,1527.29,2,0.2,Mismo día,Consumidor,2443.66,sí
+V-00349,2026-12-19,Tecnología,Máquinas,1814.41,2,0.5,Segunda clase,Corporativo,1814.41,sí
+V-00350,2026-06-03,Tecnología,Máquinas,169.23,5,0.0,Estándar,Consumidor,846.15,sí
+V-00351,2026-06-19,Tecnología,Accesorios,38.09,2,0.8,Primera clase,Oficina en casa,15.24,sí
+V-00352,2026-10-06,Tecnología,Accesorios,304.69,3,0.3,Estándar,Oficina en casa,639.85,sí
+V-00353,2026-09-17,Tecnología,Accesorios,503.03,1,0.0,Estándar,Consumidor,503.03,sí
+V-00354,2026-11-18,Tecnología,Máquinas,29.07,1,0.0,Estándar,Consumidor,29.07,sí
+V-00355,2026-10-15,Tecnología,Teléfonos,83.58,2,0.0,Estándar,Corporativo,167.16,sí
+V-00356,2026-12-17,Tecnología,Accesorios,20.77,8,0.3,Estándar,Oficina en casa,116.31,sí
+V-00357,2026-11-23,Tecnología,Copiadoras,2072.62,2,0.1,Estándar,Consumidor,3730.72,sí
+V-00358,2026-06-24,Tecnología,Teléfonos,1613.48,2,0.0,Estándar,Consumidor,3226.96,sí
+V-00359,2026-08-16,Tecnología,Accesorios,37.71,3,0.0,Estándar,Corporativo,113.13,sí
+V-00360,2026-09-18,Tecnología,Copiadoras,52.14,2,0.0,Segunda clase,Corporativo,104.28,sí
+V-00361,2026-06-28,Tecnología,Teléfonos,18.53,3,0.0,Primera clase,Consumidor,55.59,sí
+V-00362,2026-09-04,Tecnología,Accesorios,14.48,6,0.7,Estándar,Corporativo,26.06,sí
+V-00363,2026-11-04,Tecnología,Accesorios,2045.72,2,0.2,Estándar,Corporativo,3273.15,sí
+V-00364,2026-08-03,Tecnología,Accesorios,10.38,3,0.2,Segunda clase,Oficina en casa,24.91,sí
+V-00365,2026-04-20,Tecnología,Accesorios,29.37,3,0.2,Primera clase,Corporativo,70.49,sí
+V-00366,2026-04-13,Tecnología,Accesorios,1828.55,2,0.1,Estándar,Consumidor,3291.39,sí
+V-00367,2026-09-24,Tecnología,Máquinas,60.58,1,0.0,Primera clase,Corporativo,60.58,sí
+V-00368,2026-06-21,Tecnología,Teléfonos,1079.09,2,0.0,Estándar,Oficina en casa,2158.18,sí
+V-00369,2026-03-11,Tecnología,Accesorios,190.92,1,0.7,Estándar,Consumidor,57.28,sí
+V-00370,2026-11-27,Tecnología,Accesorios,46.77,2,0.0,Segunda clase,Corporativo,93.54,sí
+V-00371,2026-08-24,Tecnología,Accesorios,40.62,1,0.2,Estándar,Corporativo,32.5,sí
+V-00372,2026-12-09,Tecnología,Copiadoras,131.0,3,0.0,Estándar,Corporativo,393.0,sí
+V-00373,2026-04-11,Tecnología,Accesorios,280.08,8,0.0,Segunda clase,Consumidor,2240.64,sí
+V-00374,2026-04-10,Tecnología,Máquinas,44.94,4,0.0,Segunda clase,Oficina en casa,179.76,sí
+V-00375,2026-11-05,Tecnología,Teléfonos,99.28,3,0.0,Estándar,Corporativo,297.84,sí
+V-00376,2026-02-05,Tecnología,Copiadoras,60.92,4,0.0,Mismo día,Consumidor,243.68,sí
+V-00377,2026-01-30,Tecnología,Teléfonos,30.67,1,0.0,Segunda clase,Consumidor,30.67,sí
+V-00378,2026-01-14,Tecnología,Máquinas,42.31,2,0.0,Estándar,Oficina en casa,84.62,sí
+V-00379,2026-08-12,Tecnología,Teléfonos,23.56,2,0.0,Primera clase,Corporativo,47.12,sí
+V-00380,2026-04-22,Tecnología,Teléfonos,489.04,1,0.0,Estándar,Corporativo,489.04,sí
+V-00381,2026-10-18,Tecnología,Accesorios,59.7,1,0.0,Estándar,Consumidor,59.7,sí
+V-00382,2026-04-29,Tecnología,Máquinas,432.05,2,0.0,Segunda clase,Consumidor,864.1,sí
+V-00383,2026-05-25,Tecnología,Accesorios,48.53,3,0.0,Segunda clase,Consumidor,145.59,sí
+V-00384,2026-09-15,Tecnología,Teléfonos,21.02,2,0.2,Segunda clase,Consumidor,33.63,sí
+V-00385,2026-10-12,Tecnología,Accesorios,43.99,2,0.0,Primera clase,Oficina en casa,87.98,sí
+V-00386,2026-09-30,Tecnología,Accesorios,128.27,3,0.0,Estándar,Consumidor,384.81,sí
+V-00387,2026-09-22,Tecnología,Copiadoras,12.88,2,0.0,Estándar,Consumidor,25.76,sí
+V-00388,2026-12-30,Tecnología,Copiadoras,54.39,1,0.4,Estándar,Corporativo,32.63,sí
+V-00389,2026-02-04,Tecnología,Teléfonos,38.43,5,0.0,Estándar,Oficina en casa,192.15,sí
+V-00390,2026-11-26,Tecnología,Accesorios,92.48,1,0.0,Segunda clase,Corporativo,92.48,sí
+V-00391,2026-08-20,Tecnología,Accesorios,1171.42,1,0.0,Primera clase,Consumidor,1171.42,sí
+V-00392,2026-08-04,Tecnología,Teléfonos,49.19,5,0.0,Mismo día,Corporativo,245.95,sí
+V-00393,2026-09-18,Tecnología,Copiadoras,257.72,1,0.0,Estándar,Consumidor,257.72,sí
+V-00394,2026-05-22,Tecnología,Accesorios,113.8,1,0.0,Estándar,Consumidor,113.8,sí
+V-00395,2026-11-01,Tecnología,Accesorios,988.73,2,0.0,Segunda clase,Consumidor,1977.46,sí
+V-00396,2026-12-15,Tecnología,Accesorios,10.91,4,0.0,Estándar,Corporativo,43.64,sí
+V-00397,2026-09-25,Tecnología,Accesorios,555.18,1,0.0,Estándar,Consumidor,555.18,sí
+V-00398,2026-02-09,Tecnología,Accesorios,8.5,5,0.0,Estándar,Corporativo,42.5,sí
+V-00399,2026-12-15,Tecnología,Accesorios,2040.03,4,0.5,Segunda clase,Consumidor,4080.06,sí
+V-00400,2026-12-14,Tecnología,Teléfonos,23.94,9,0.0,Mismo día,Oficina en casa,215.46,sí
+V-00401,2026-06-10,Tecnología,Máquinas,21.41,6,0.2,Segunda clase,Consumidor,102.77,sí
+V-00402,2026-06-28,Tecnología,Accesorios,49.28,2,0.0,Estándar,Consumidor,98.56,sí
+V-00403,2026-08-25,Tecnología,Máquinas,39.89,1,0.1,Estándar,Oficina en casa,35.9,sí
+V-00404,2026-06-04,Tecnología,Máquinas,29.56,9,0.0,Estándar,Consumidor,266.04,sí
+V-00405,2026-11-30,Tecnología,Accesorios,804.52,5,0.0,Estándar,Corporativo,4022.6,sí
+V-00406,2026-06-27,Tecnología,Teléfonos,213.44,1,0.0,Estándar,Oficina en casa,213.44,sí
+V-00407,2026-03-09,Tecnología,Teléfonos,52.99,2,0.0,Estándar,Corporativo,105.98,sí
+V-00408,2026-07-26,Tecnología,Accesorios,100.75,1,0.0,Estándar,Oficina en casa,100.75,sí
+V-00409,2026-01-04,Tecnología,Accesorios,33.61,3,0.0,Estándar,Consumidor,100.83,sí
+V-00410,2026-08-31,Tecnología,Teléfonos,46.1,1,0.0,Primera clase,Oficina en casa,46.1,sí
+V-00411,2026-10-21,Tecnología,Copiadoras,116.11,3,0.7,Estándar,Corporativo,104.5,sí
+V-00412,2026-12-21,Tecnología,Máquinas,33.13,4,0.0,Primera clase,Consumidor,132.52,sí
+V-00413,2026-10-03,Tecnología,Accesorios,28.69,3,0.3,Estándar,Corporativo,60.25,sí
+V-00414,2026-11-27,Tecnología,Copiadoras,212.36,1,0.0,Segunda clase,Oficina en casa,212.36,sí
+V-00415,2026-02-01,Tecnología,Copiadoras,200.14,4,0.2,Estándar,Corporativo,640.45,sí
+V-00416,2026-12-08,Tecnología,Teléfonos,59.47,1,0.0,Primera clase,Consumidor,59.47,sí
+V-00417,2026-07-05,Tecnología,Accesorios,681.87,2,0.0,Mismo día,Corporativo,1363.74,sí
+V-00418,2026-05-25,Tecnología,Accesorios,11.12,2,0.0,Estándar,Consumidor,22.24,sí
+V-00419,2026-06-06,Tecnología,Teléfonos,53.88,1,0.0,Primera clase,Corporativo,53.88,sí
+V-00420,2026-10-29,Tecnología,Teléfonos,1469.92,2,0.0,Estándar,Consumidor,2939.84,sí
+V-00421,2026-03-21,Tecnología,Máquinas,664.01,2,0.0,Segunda clase,Corporativo,1328.02,sí
+V-00422,2026-12-02,Tecnología,Copiadoras,13.42,1,0.0,Mismo día,Consumidor,13.42,sí
+V-00423,2026-11-01,Tecnología,Máquinas,42.34,3,0.0,Estándar,Consumidor,127.02,sí
+V-00424,2026-12-02,Tecnología,Accesorios,153.64,4,0.0,Estándar,Consumidor,614.56,sí
+V-00425,2026-08-19,Tecnología,Accesorios,10.89,2,0.0,Estándar,Consumidor,21.78,sí
+V-00426,2026-08-25,Tecnología,Accesorios,35.1,2,0.2,Estándar,Consumidor,56.16,sí
+V-00427,2026-04-08,Tecnología,Accesorios,62.07,6,0.0,Estándar,Consumidor,372.42,sí
+V-00428,2026-01-27,Tecnología,Accesorios,68.37,2,0.0,Estándar,Consumidor,136.74,sí
+V-00429,2026-03-02,Tecnología,Máquinas,172.81,3,0.0,Mismo día,Corporativo,518.43,sí
+V-00430,2026-11-25,Tecnología,Accesorios,37.83,2,0.0,Estándar,Oficina en casa,75.66,sí
+V-00431,2026-12-29,Tecnología,Máquinas,21.39,2,0.0,Primera clase,Consumidor,42.78,sí
+V-00432,2026-08-24,Tecnología,Máquinas,40.2,9,0.0,Primera clase,Consumidor,361.8,sí
+V-00433,2026-12-22,Tecnología,Accesorios,1337.78,1,0.0,Estándar,Corporativo,1337.78,sí
+V-00434,2026-08-26,Tecnología,Accesorios,37.51,3,0.2,Estándar,Oficina en casa,90.02,sí
+V-00435,2026-03-02,Tecnología,Accesorios,132.81,1,0.0,Estándar,Consumidor,132.81,sí
+V-00436,2026-09-07,Tecnología,Teléfonos,97.11,2,0.2,Segunda clase,Corporativo,155.38,sí
+V-00437,2026-10-04,Tecnología,Accesorios,24.82,4,0.2,Estándar,Oficina en casa,79.42,sí
+V-00438,2026-06-16,Tecnología,Teléfonos,231.32,4,0.0,Primera clase,Consumidor,925.28,sí
+V-00439,2026-08-24,Tecnología,Teléfonos,881.88,1,0.0,Primera clase,Corporativo,881.88,sí
+V-00440,2026-08-20,Tecnología,Máquinas,299.92,4,0.0,Mismo día,Corporativo,1199.68,sí
+V-00441,2026-08-27,Tecnología,Accesorios,32.93,1,0.0,Estándar,Oficina en casa,32.93,sí
+V-00442,2026-07-05,Tecnología,Teléfonos,166.41,2,0.0,Segunda clase,Consumidor,332.82,sí
+V-00443,2026-09-23,Tecnología,Accesorios,22.57,1,0.0,Estándar,Corporativo,22.57,sí
+V-00444,2026-12-06,Tecnología,Accesorios,2102.29,2,0.0,Estándar,Corporativo,4204.58,sí
+V-00445,2026-11-09,Tecnología,Accesorios,1139.32,2,0.0,Estándar,Consumidor,2278.64,sí
+V-00446,2026-03-23,Tecnología,Accesorios,45.42,1,0.0,Estándar,Consumidor,45.42,sí
+V-00447,2026-08-31,Tecnología,Accesorios,61.32,3,0.0,Mismo día,Consumidor,183.96,sí
+V-00448,2026-07-19,Tecnología,Máquinas,1749.86,2,0.0,Segunda clase,Consumidor,3499.72,sí
+V-00449,2026-11-02,Tecnología,Accesorios,20.11,5,0.0,Estándar,Corporativo,100.55,sí
+V-00450,2026-07-20,Tecnología,Accesorios,1014.6,1,0.3,Segunda clase,Consumidor,710.22,sí
+V-00451,2026-11-02,Tecnología,Accesorios,867.44,4,0.0,Segunda clase,Corporativo,3469.76,sí
+V-00452,2026-08-28,Tecnología,Copiadoras,131.41,2,0.0,Estándar,Consumidor,262.82,sí
+V-00453,2026-06-22,Tecnología,Accesorios,22.79,1,0.3,Primera clase,Consumidor,15.95,sí
+V-00454,2026-11-06,Tecnología,Accesorios,179.05,2,0.0,Primera clase,Consumidor,358.1,sí
+V-00455,2026-07-03,Tecnología,Máquinas,29.9,3,0.0,Estándar,Consumidor,89.7,sí
+V-00456,2026-06-06,Tecnología,Copiadoras,36.16,8,0.0,Segunda clase,Corporativo,289.28,sí
+V-00457,2026-10-31,Tecnología,Copiadoras,56.76,2,0.0,Primera clase,Consumidor,113.52,sí
+V-00458,2026-07-15,Tecnología,Copiadoras,39.16,2,0.0,Estándar,Consumidor,78.32,sí
+V-00459,2026-06-24,Tecnología,Accesorios,37.47,6,0.0,Estándar,Oficina en casa,224.82,sí
+V-00460,2026-03-20,Tecnología,Accesorios,16.37,2,0.0,Segunda clase,Corporativo,32.74,sí
+V-00461,2026-11-18,Tecnología,Máquinas,548.18,2,0.0,Primera clase,Corporativo,1096.36,sí
+V-00462,2026-12-05,Tecnología,Teléfonos,23.57,9,0.0,Primera clase,Corporativo,212.13,sí
+V-00463,2026-03-30,Tecnología,Copiadoras,50.16,2,0.0,Estándar,Corporativo,100.32,sí
+V-00464,2026-08-10,Tecnología,Copiadoras,40.0,2,0.3,Estándar,Consumidor,56.0,sí
+V-00465,2026-04-18,Tecnología,Copiadoras,425.88,6,0.1,Estándar,Oficina en casa,2299.75,sí
+V-00466,2026-11-21,Tecnología,Teléfonos,55.2,3,0.3,Mismo día,Corporativo,115.92,sí
+V-00467,2026-11-20,Tecnología,Accesorios,1339.38,3,0.2,Estándar,Corporativo,3214.51,sí
+V-00468,2026-01-30,Tecnología,Máquinas,25.81,2,0.4,Estándar,Corporativo,30.97,sí
+V-00469,2026-12-05,Tecnología,Copiadoras,1039.49,2,0.4,Estándar,Consumidor,1247.39,sí

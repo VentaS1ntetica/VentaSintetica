@@ -1,0 +1,501 @@
+﻿id_venta,fecha,categoria,subcategoria,precio_unitario,cantidad,descuento,modalidad_envio,segmento,subtotal,es_sintetico
+V-00001,2026-05-24,Suministros de oficina,Arte,3.27,4,0.0,Mismo día,Corporativo,13.08,sí
+V-00002,2026-06-14,Tecnología,Teléfonos,335.12,6,0.5,Segunda clase,Consumidor,1005.36,sí
+V-00003,2026-11-26,Suministros de oficina,Etiquetas,5.19,3,0.0,Segunda clase,Oficina en casa,15.57,sí
+V-00004,2026-08-22,Tecnología,Teléfonos,31.44,2,0.0,Estándar,Consumidor,62.88,sí
+V-00005,2026-05-03,Suministros de oficina,Almacenamiento,26.33,4,0.2,Primera clase,Consumidor,84.26,sí
+V-00006,2026-07-31,Suministros de oficina,Carpetas,4.86,5,0.2,Segunda clase,Consumidor,19.44,sí
+V-00007,2026-04-23,Suministros de oficina,Carpetas,5.0,1,0.2,Segunda clase,Oficina en casa,4.0,sí
+V-00008,2026-12-25,Suministros de oficina,Arte,3.52,3,0.0,Primera clase,Oficina en casa,10.56,sí
+V-00009,2026-06-04,Mobiliario,Libreros,124.45,2,0.15,Segunda clase,Consumidor,211.56,sí
+V-00010,2026-10-14,Mobiliario,Sillas,29.86,4,0.2,Estándar,Oficina en casa,95.55,sí
+V-00011,2026-03-12,Suministros de oficina,Carpetas,8.24,9,0.0,Estándar,Corporativo,74.16,sí
+V-00012,2026-07-29,Suministros de oficina,Almacenamiento,28.06,6,0.7,Mismo día,Consumidor,50.51,sí
+V-00013,2026-11-20,Mobiliario,Libreros,234.8,3,0.0,Estándar,Corporativo,704.4,sí
+V-00014,2026-12-26,Suministros de oficina,Carpetas,19.18,6,0.2,Estándar,Consumidor,92.06,sí
+V-00015,2026-09-14,Suministros de oficina,Carpetas,7.14,5,0.2,Estándar,Consumidor,28.56,sí
+V-00016,2026-12-08,Suministros de oficina,Papel,36.92,4,0.0,Segunda clase,Consumidor,147.68,sí
+V-00017,2026-05-18,Suministros de oficina,Carpetas,5.92,6,0.0,Estándar,Corporativo,35.52,sí
+V-00018,2026-12-02,Suministros de oficina,Arte,5.11,3,0.2,Estándar,Consumidor,12.26,sí
+V-00019,2026-05-26,Mobiliario,Sillas,421.87,4,0.3,Estándar,Consumidor,1181.24,sí
+V-00020,2026-02-18,Tecnología,Teléfonos,13.86,3,0.2,Primera clase,Consumidor,33.26,sí
+V-00021,2026-03-24,Suministros de oficina,Carpetas,7.19,8,0.8,Segunda clase,Consumidor,11.5,sí
+V-00022,2026-02-10,Suministros de oficina,Electrodomésticos,33.33,3,0.0,Estándar,Corporativo,99.99,sí
+V-00023,2026-06-30,Mobiliario,Decoración,134.98,2,0.0,Segunda clase,Consumidor,269.96,sí
+V-00024,2026-10-28,Suministros de oficina,Carpetas,5.23,2,0.2,Estándar,Consumidor,8.37,sí
+V-00025,2026-03-25,Mobiliario,Decoración,101.05,4,0.0,Estándar,Oficina en casa,404.2,sí
+V-00026,2026-07-07,Suministros de oficina,Carpetas,4.86,7,0.8,Estándar,Consumidor,6.8,sí
+V-00027,2026-05-15,Tecnología,Accesorios,73.36,3,0.0,Estándar,Corporativo,220.08,sí
+V-00028,2026-05-02,Suministros de oficina,Carpetas,2.72,4,0.2,Estándar,Corporativo,8.7,sí
+V-00029,2026-05-05,Suministros de oficina,Arte,3.53,7,0.0,Estándar,Oficina en casa,24.71,sí
+V-00030,2026-05-22,Suministros de oficina,Almacenamiento,130.28,4,0.0,Segunda clase,Corporativo,521.12,sí
+V-00031,2026-11-23,Suministros de oficina,Papel,128.79,4,0.0,Segunda clase,Consumidor,515.16,sí
+V-00032,2026-02-28,Suministros de oficina,Papel,4.98,2,0.2,Segunda clase,Corporativo,7.97,sí
+V-00033,2026-06-10,Mobiliario,Decoración,4.05,3,0.2,Primera clase,Oficina en casa,9.72,sí
+V-00034,2026-05-12,Suministros de oficina,Papel,10.33,2,0.0,Segunda clase,Consumidor,20.66,sí
+V-00035,2026-03-15,Suministros de oficina,Carpetas,17.64,3,0.2,Estándar,Consumidor,42.34,sí
+V-00036,2026-05-06,Mobiliario,Sillas,364.51,5,0.1,Mismo día,Consumidor,1640.3,sí
+V-00037,2026-11-04,Tecnología,Teléfonos,209.42,3,0.0,Estándar,Consumidor,628.26,sí
+V-00038,2026-01-15,Mobiliario,Decoración,15.16,5,0.6,Segunda clase,Corporativo,30.32,sí
+V-00039,2026-05-08,Suministros de oficina,Papel,4.18,1,0.0,Estándar,Consumidor,4.18,sí
+V-00040,2026-09-21,Mobiliario,Decoración,4.84,2,0.2,Estándar,Corporativo,7.74,sí
+V-00041,2026-11-14,Suministros de oficina,Almacenamiento,66.93,9,0.2,Mismo día,Consumidor,481.9,sí
+V-00042,2026-11-25,Tecnología,Accesorios,24.6,3,0.2,Estándar,Corporativo,59.04,sí
+V-00043,2026-04-22,Mobiliario,Decoración,15.15,1,0.6,Estándar,Consumidor,6.06,sí
+V-00044,2026-07-10,Mobiliario,Libreros,76.05,5,0.32,Segunda clase,Consumidor,258.57,sí
+V-00045,2026-09-25,Tecnología,Teléfonos,87.73,11,0.0,Primera clase,Consumidor,965.03,sí
+V-00046,2026-09-25,Tecnología,Teléfonos,196.88,9,0.0,Segunda clase,Corporativo,1771.92,sí
+V-00047,2026-05-13,Suministros de oficina,Carpetas,40.71,4,0.8,Segunda clase,Consumidor,32.57,sí
+V-00048,2026-12-09,Suministros de oficina,Etiquetas,2.61,5,0.0,Segunda clase,Corporativo,13.05,sí
+V-00049,2026-02-20,Mobiliario,Mesas,30.99,6,0.2,Estándar,Consumidor,148.75,sí
+V-00050,2026-05-05,Tecnología,Teléfonos,37.2,2,0.2,Segunda clase,Consumidor,59.52,sí
+V-00051,2026-11-06,Suministros de oficina,Carpetas,4.2,2,0.2,Estándar,Oficina en casa,6.72,sí
+V-00052,2026-07-01,Suministros de oficina,Etiquetas,2.41,1,0.0,Mismo día,Consumidor,2.41,sí
+V-00053,2026-07-25,Suministros de oficina,Electrodomésticos,17.73,2,0.2,Segunda clase,Consumidor,28.37,sí
+V-00054,2026-03-21,Suministros de oficina,Arte,202.88,3,0.0,Primera clase,Corporativo,608.64,sí
+V-00055,2026-09-22,Mobiliario,Libreros,67.05,3,0.2,Estándar,Corporativo,160.92,sí
+V-00056,2026-05-25,Suministros de oficina,Arte,69.61,3,0.0,Segunda clase,Consumidor,208.83,sí
+V-00057,2026-09-14,Suministros de oficina,Sobres,73.12,1,0.0,Mismo día,Consumidor,73.12,sí
+V-00058,2026-05-18,Tecnología,Accesorios,9.21,3,0.0,Estándar,Corporativo,27.63,sí
+V-00059,2026-11-05,Tecnología,Teléfonos,31.88,7,0.2,Primera clase,Corporativo,178.53,sí
+V-00060,2026-09-04,Suministros de oficina,Electrodomésticos,56.46,4,0.0,Mismo día,Consumidor,225.84,sí
+V-00061,2026-11-21,Mobiliario,Decoración,8.04,4,0.6,Estándar,Oficina en casa,12.86,sí
+V-00062,2026-09-15,Tecnología,Teléfonos,209.95,3,0.0,Estándar,Oficina en casa,629.85,sí
+V-00063,2026-09-17,Suministros de oficina,Almacenamiento,28.02,9,0.2,Estándar,Oficina en casa,201.74,sí
+V-00064,2026-02-22,Suministros de oficina,Almacenamiento,12.1,6,0.2,Segunda clase,Corporativo,58.08,sí
+V-00065,2026-09-20,Mobiliario,Mesas,214.77,2,0.0,Primera clase,Oficina en casa,429.54,sí
+V-00066,2026-12-18,Suministros de oficina,Papel,4.06,2,0.0,Estándar,Consumidor,8.12,sí
+V-00067,2026-09-17,Suministros de oficina,Etiquetas,3.66,3,0.0,Estándar,Corporativo,10.98,sí
+V-00068,2026-09-10,Mobiliario,Decoración,5.87,3,0.0,Estándar,Consumidor,17.61,sí
+V-00069,2026-04-01,Mobiliario,Libreros,2.02,4,0.2,Primera clase,Oficina en casa,6.46,sí
+V-00070,2026-11-14,Suministros de oficina,Electrodomésticos,71.37,8,0.0,Primera clase,Corporativo,570.96,sí
+V-00071,2026-01-07,Mobiliario,Libreros,65.31,2,0.15,Estándar,Consumidor,111.03,sí
+V-00072,2026-11-13,Suministros de oficina,Electrodomésticos,28.74,4,0.2,Estándar,Corporativo,91.97,sí
+V-00073,2026-12-27,Suministros de oficina,Papel,6.18,5,0.2,Estándar,Consumidor,24.72,sí
+V-00074,2026-04-08,Suministros de oficina,Electrodomésticos,113.0,3,0.8,Estándar,Corporativo,67.8,sí
+V-00075,2026-06-02,Mobiliario,Mesas,57.38,3,0.0,Estándar,Corporativo,172.14,sí
+V-00076,2026-04-09,Suministros de oficina,Arte,4.11,2,0.0,Estándar,Oficina en casa,8.22,sí
+V-00077,2026-01-10,Tecnología,Teléfonos,46.88,4,0.4,Primera clase,Consumidor,112.51,sí
+V-00078,2026-01-21,Tecnología,Teléfonos,134.59,3,0.2,Segunda clase,Consumidor,323.02,sí
+V-00079,2026-12-18,Suministros de oficina,Arte,34.45,3,0.2,Estándar,Consumidor,82.68,sí
+V-00080,2026-05-25,Mobiliario,Libreros,187.95,5,0.5,Mismo día,Consumidor,469.88,sí
+V-00081,2026-05-21,Suministros de oficina,Sobres,14.11,2,0.0,Estándar,Consumidor,28.22,sí
+V-00082,2026-08-13,Suministros de oficina,Carpetas,26.89,6,0.7,Estándar,Consumidor,48.4,sí
+V-00083,2026-07-26,Suministros de oficina,Papel,3.91,7,0.0,Primera clase,Oficina en casa,27.37,sí
+V-00084,2026-10-06,Tecnología,Copiadoras,167.69,5,0.2,Primera clase,Corporativo,670.76,sí
+V-00085,2026-06-01,Suministros de oficina,Papel,6.88,2,0.2,Primera clase,Corporativo,11.01,sí
+V-00086,2026-09-03,Mobiliario,Libreros,101.18,2,0.15,Estándar,Consumidor,172.01,sí
+V-00087,2026-03-23,Suministros de oficina,Papel,25.19,6,0.0,Estándar,Corporativo,151.14,sí
+V-00088,2026-03-15,Mobiliario,Decoración,16.12,8,0.0,Estándar,Oficina en casa,128.96,sí
+V-00089,2026-12-05,Suministros de oficina,Etiquetas,4.97,2,0.2,Estándar,Consumidor,7.95,sí
+V-00090,2026-09-16,Mobiliario,Decoración,14.25,6,0.0,Primera clase,Corporativo,85.5,sí
+V-00091,2026-12-05,Tecnología,Copiadoras,1754.77,6,0.2,Estándar,Corporativo,8422.9,sí
+V-00092,2026-09-21,Suministros de oficina,Sobres,46.11,4,0.2,Segunda clase,Consumidor,147.55,sí
+V-00093,2026-07-14,Tecnología,Accesorios,56.34,4,0.0,Primera clase,Corporativo,225.36,sí
+V-00094,2026-09-12,Suministros de oficina,Carpetas,3.69,5,0.2,Primera clase,Consumidor,14.76,sí
+V-00095,2026-10-10,Suministros de oficina,Carpetas,6.86,4,0.7,Estándar,Corporativo,8.23,sí
+V-00096,2026-06-19,Suministros de oficina,Almacenamiento,61.04,3,0.2,Estándar,Corporativo,146.5,sí
+V-00097,2026-06-11,Suministros de oficina,Carpetas,43.49,7,0.0,Estándar,Consumidor,304.43,sí
+V-00098,2026-12-03,Suministros de oficina,Arte,13.7,4,0.2,Segunda clase,Consumidor,43.84,sí
+V-00099,2026-09-04,Tecnología,Teléfonos,209.33,4,0.2,Segunda clase,Corporativo,669.86,sí
+V-00100,2026-10-30,Mobiliario,Mesas,503.55,5,0.4,Estándar,Consumidor,1510.65,sí
+V-00101,2026-07-29,Suministros de oficina,Carpetas,6.19,4,0.7,Estándar,Oficina en casa,7.43,sí
+V-00102,2026-10-22,Mobiliario,Mesas,67.56,4,0.0,Estándar,Corporativo,270.24,sí
+V-00103,2026-08-09,Suministros de oficina,Papel,4.44,7,0.2,Estándar,Consumidor,24.86,sí
+V-00104,2026-04-30,Suministros de oficina,Carpetas,8.15,3,0.8,Estándar,Consumidor,4.89,sí
+V-00105,2026-09-24,Suministros de oficina,Carpetas,2.9,5,0.2,Segunda clase,Corporativo,11.6,sí
+V-00106,2026-02-21,Mobiliario,Decoración,36.64,5,0.0,Primera clase,Corporativo,183.2,sí
+V-00107,2026-12-14,Tecnología,Teléfonos,211.74,3,0.4,Mismo día,Corporativo,381.13,sí
+V-00108,2026-07-09,Suministros de oficina,Sujetadores,3.72,3,0.2,Primera clase,Oficina en casa,8.93,sí
+V-00109,2026-10-03,Tecnología,Teléfonos,600.48,2,0.0,Primera clase,Consumidor,1200.96,sí
+V-00110,2026-12-28,Suministros de oficina,Electrodomésticos,67.71,3,0.2,Segunda clase,Consumidor,162.5,sí
+V-00111,2026-06-14,Suministros de oficina,Carpetas,7.97,9,0.0,Segunda clase,Oficina en casa,71.73,sí
+V-00112,2026-11-07,Suministros de oficina,Almacenamiento,16.7,13,0.2,Segunda clase,Consumidor,173.68,sí
+V-00113,2026-06-10,Tecnología,Teléfonos,5.08,3,0.2,Primera clase,Consumidor,12.19,sí
+V-00114,2026-12-18,Suministros de oficina,Arte,4.36,9,0.2,Estándar,Oficina en casa,31.39,sí
+V-00115,2026-12-06,Suministros de oficina,Almacenamiento,298.44,5,0.0,Estándar,Corporativo,1492.2,sí
+V-00116,2026-07-27,Suministros de oficina,Electrodomésticos,103.82,2,0.0,Estándar,Consumidor,207.64,sí
+V-00117,2026-11-23,Mobiliario,Libreros,17.92,3,0.2,Estándar,Oficina en casa,43.01,sí
+V-00118,2026-02-21,Tecnología,Copiadoras,820.56,5,0.0,Estándar,Consumidor,4102.8,sí
+V-00119,2026-10-14,Mobiliario,Decoración,38.28,5,0.2,Primera clase,Corporativo,153.12,sí
+V-00120,2026-11-19,Suministros de oficina,Electrodomésticos,174.03,4,0.0,Segunda clase,Consumidor,696.12,sí
+V-00121,2026-05-19,Suministros de oficina,Almacenamiento,40.45,7,0.4,Mismo día,Consumidor,169.89,sí
+V-00122,2026-09-20,Suministros de oficina,Sujetadores,3.25,5,0.0,Mismo día,Consumidor,16.25,sí
+V-00123,2026-10-03,Mobiliario,Libreros,53.75,3,0.0,Estándar,Oficina en casa,161.25,sí
+V-00124,2026-06-13,Suministros de oficina,Papel,4.86,4,0.2,Mismo día,Consumidor,15.55,sí
+V-00125,2026-01-02,Tecnología,Teléfonos,61.05,2,0.0,Estándar,Oficina en casa,122.1,sí
+V-00126,2026-11-15,Mobiliario,Decoración,5.07,1,0.0,Estándar,Consumidor,5.07,sí
+V-00127,2026-12-11,Suministros de oficina,Sobres,19.57,2,0.0,Segunda clase,Consumidor,39.14,sí
+V-00128,2026-05-05,Suministros de oficina,Papel,5.01,11,0.0,Primera clase,Consumidor,55.11,sí
+V-00129,2026-06-04,Mobiliario,Mesas,205.98,4,0.45,Estándar,Consumidor,453.16,sí
+V-00130,2026-11-18,Suministros de oficina,Electrodomésticos,178.35,3,0.1,Segunda clase,Corporativo,481.54,sí
+V-00131,2026-12-06,Suministros de oficina,Carpetas,5.96,8,0.2,Estándar,Corporativo,38.14,sí
+V-00132,2026-09-28,Suministros de oficina,Almacenamiento,234.03,8,0.0,Primera clase,Corporativo,1872.24,sí
+V-00133,2026-03-19,Tecnología,Teléfonos,76.41,3,0.2,Estándar,Oficina en casa,183.38,sí
+V-00134,2026-03-11,Suministros de oficina,Papel,12.62,10,0.0,Estándar,Corporativo,126.2,sí
+V-00135,2026-05-19,Suministros de oficina,Papel,4.33,7,0.2,Primera clase,Consumidor,24.25,sí
+V-00136,2026-03-01,Tecnología,Teléfonos,8.8,2,0.0,Primera clase,Oficina en casa,17.6,sí
+V-00137,2026-09-29,Suministros de oficina,Sobres,3.31,1,0.0,Estándar,Oficina en casa,3.31,sí
+V-00138,2026-05-15,Tecnología,Accesorios,19.28,4,0.0,Estándar,Consumidor,77.12,sí
+V-00139,2026-09-24,Suministros de oficina,Carpetas,148.4,10,0.7,Segunda clase,Corporativo,445.2,sí
+V-00140,2026-05-03,Tecnología,Teléfonos,7.1,6,0.2,Primera clase,Consumidor,34.08,sí
+V-00141,2026-05-16,Suministros de oficina,Arte,56.59,12,0.2,Estándar,Consumidor,543.26,sí
+V-00142,2026-10-16,Mobiliario,Sillas,165.81,3,0.2,Estándar,Consumidor,397.94,sí
+V-00143,2026-08-30,Suministros de oficina,Etiquetas,16.05,4,0.0,Primera clase,Consumidor,64.2,sí
+V-00144,2026-06-18,Suministros de oficina,Sobres,15.7,1,0.0,Estándar,Consumidor,15.7,sí
+V-00145,2026-08-15,Tecnología,Accesorios,45.98,2,0.2,Estándar,Corporativo,73.57,sí
+V-00146,2026-05-09,Tecnología,Teléfonos,259.56,4,0.2,Mismo día,Consumidor,830.59,sí
+V-00147,2026-12-11,Mobiliario,Decoración,27.58,2,0.6,Estándar,Corporativo,22.06,sí
+V-00148,2026-05-17,Suministros de oficina,Carpetas,8.53,2,0.8,Estándar,Corporativo,3.41,sí
+V-00149,2026-02-13,Mobiliario,Libreros,24.83,4,0.15,Segunda clase,Corporativo,84.42,sí
+V-00150,2026-11-01,Suministros de oficina,Papel,4.59,2,0.2,Segunda clase,Oficina en casa,7.34,sí
+V-00151,2026-10-26,Suministros de oficina,Arte,14.92,2,0.2,Segunda clase,Oficina en casa,23.87,sí
+V-00152,2026-12-28,Tecnología,Teléfonos,191.6,3,0.4,Primera clase,Corporativo,344.88,sí
+V-00153,2026-05-05,Tecnología,Máquinas,194.12,3,0.4,Primera clase,Corporativo,349.42,sí
+V-00154,2026-03-18,Suministros de oficina,Carpetas,7.92,13,0.2,Estándar,Corporativo,82.37,sí
+V-00155,2026-03-04,Mobiliario,Sillas,168.42,5,0.2,Estándar,Corporativo,673.68,sí
+V-00156,2026-03-21,Suministros de oficina,Carpetas,28.68,4,0.7,Mismo día,Corporativo,34.42,sí
+V-00157,2026-07-09,Suministros de oficina,Almacenamiento,203.73,1,0.0,Estándar,Consumidor,203.73,sí
+V-00158,2026-12-21,Suministros de oficina,Carpetas,6.76,4,0.2,Estándar,Consumidor,21.63,sí
+V-00159,2026-05-23,Tecnología,Teléfonos,70.67,4,0.0,Segunda clase,Consumidor,282.68,sí
+V-00160,2026-08-24,Suministros de oficina,Carpetas,152.86,3,0.5,Estándar,Consumidor,229.29,sí
+V-00161,2026-10-04,Suministros de oficina,Papel,5.83,1,0.2,Mismo día,Corporativo,4.66,sí
+V-00162,2026-12-29,Suministros de oficina,Sujetadores,3.18,7,0.2,Primera clase,Consumidor,17.81,sí
+V-00163,2026-06-07,Mobiliario,Libreros,125.91,4,0.0,Estándar,Consumidor,503.64,sí
+V-00164,2026-06-02,Suministros de oficina,Almacenamiento,4.45,4,0.0,Primera clase,Consumidor,17.8,sí
+V-00165,2026-03-18,Mobiliario,Sillas,392.69,6,0.1,Estándar,Oficina en casa,2120.53,sí
+V-00166,2026-11-12,Tecnología,Accesorios,11.85,3,0.2,Primera clase,Oficina en casa,28.44,sí
+V-00167,2026-06-25,Mobiliario,Sillas,68.29,3,0.0,Mismo día,Consumidor,204.87,sí
+V-00168,2026-02-23,Mobiliario,Sillas,100.06,4,0.0,Primera clase,Consumidor,400.24,sí
+V-00169,2026-05-10,Mobiliario,Sillas,86.61,3,0.3,Segunda clase,Corporativo,181.88,sí
+V-00170,2026-06-29,Tecnología,Teléfonos,16.46,2,0.2,Estándar,Oficina en casa,26.34,sí
+V-00171,2026-11-09,Suministros de oficina,Arte,11.39,3,0.0,Estándar,Consumidor,34.17,sí
+V-00172,2026-12-16,Tecnología,Copiadoras,75.51,4,0.0,Primera clase,Oficina en casa,302.04,sí
+V-00173,2026-09-08,Tecnología,Teléfonos,83.67,4,0.2,Estándar,Consumidor,267.74,sí
+V-00174,2026-05-30,Suministros de oficina,Carpetas,15.68,3,0.8,Estándar,Consumidor,9.41,sí
+V-00175,2026-03-06,Suministros de oficina,Arte,15.73,3,0.2,Primera clase,Consumidor,37.75,sí
+V-00176,2026-12-02,Mobiliario,Decoración,21.2,12,0.0,Estándar,Oficina en casa,254.4,sí
+V-00177,2026-09-14,Mobiliario,Sillas,274.12,6,0.3,Mismo día,Corporativo,1151.3,sí
+V-00178,2026-08-31,Tecnología,Teléfonos,125.75,1,0.0,Estándar,Oficina en casa,125.75,sí
+V-00179,2026-11-27,Suministros de oficina,Papel,8.25,4,0.0,Mismo día,Oficina en casa,33.0,sí
+V-00180,2026-04-23,Suministros de oficina,Papel,30.76,8,0.2,Primera clase,Oficina en casa,196.86,sí
+V-00181,2026-08-28,Tecnología,Teléfonos,143.78,6,0.4,Mismo día,Consumidor,517.61,sí
+V-00182,2026-01-28,Tecnología,Teléfonos,29.98,1,0.2,Mismo día,Oficina en casa,23.98,sí
+V-00183,2026-12-17,Mobiliario,Decoración,28.9,2,0.6,Segunda clase,Oficina en casa,23.12,sí
+V-00184,2026-02-09,Suministros de oficina,Arte,2.22,5,0.0,Primera clase,Oficina en casa,11.1,sí
+V-00185,2026-11-24,Suministros de oficina,Carpetas,7.84,8,0.8,Mismo día,Oficina en casa,12.54,sí
+V-00186,2026-12-21,Tecnología,Accesorios,134.49,1,0.0,Estándar,Corporativo,134.49,sí
+V-00187,2026-06-12,Suministros de oficina,Carpetas,15.95,3,0.7,Primera clase,Corporativo,14.36,sí
+V-00188,2026-08-03,Tecnología,Accesorios,12.46,1,0.0,Primera clase,Oficina en casa,12.46,sí
+V-00189,2026-11-23,Suministros de oficina,Almacenamiento,263.88,3,0.2,Primera clase,Consumidor,633.31,sí
+V-00190,2026-03-09,Suministros de oficina,Sujetadores,115.87,9,0.0,Mismo día,Oficina en casa,1042.83,sí
+V-00191,2026-11-29,Suministros de oficina,Papel,5.65,4,0.0,Segunda clase,Consumidor,22.6,sí
+V-00192,2026-11-08,Tecnología,Teléfonos,34.02,2,0.2,Estándar,Consumidor,54.43,sí
+V-00193,2026-07-04,Mobiliario,Sillas,70.78,4,0.2,Estándar,Corporativo,226.5,sí
+V-00194,2026-09-25,Mobiliario,Decoración,46.78,2,0.6,Estándar,Oficina en casa,37.42,sí
+V-00195,2026-11-05,Tecnología,Teléfonos,129.06,3,0.2,Estándar,Corporativo,309.74,sí
+V-00196,2026-11-06,Suministros de oficina,Electrodomésticos,55.49,2,0.2,Segunda clase,Consumidor,88.78,sí
+V-00197,2026-12-19,Suministros de oficina,Papel,1.78,9,0.2,Segunda clase,Oficina en casa,12.82,sí
+V-00198,2026-03-28,Mobiliario,Sillas,66.5,2,0.1,Mismo día,Oficina en casa,119.7,sí
+V-00199,2026-07-07,Suministros de oficina,Carpetas,21.44,8,0.8,Estándar,Corporativo,34.3,sí
+V-00200,2026-11-10,Mobiliario,Libreros,41.87,4,0.0,Mismo día,Corporativo,167.48,sí
+V-00201,2026-10-25,Mobiliario,Libreros,119.08,4,0.15,Segunda clase,Consumidor,404.87,sí
+V-00202,2026-12-31,Mobiliario,Decoración,186.37,1,0.2,Segunda clase,Corporativo,149.1,sí
+V-00203,2026-01-16,Suministros de oficina,Sobres,6.47,5,0.0,Segunda clase,Oficina en casa,32.35,sí
+V-00204,2026-05-05,Suministros de oficina,Carpetas,5.49,7,0.8,Primera clase,Corporativo,7.69,sí
+V-00205,2026-11-01,Tecnología,Accesorios,1122.71,4,0.2,Mismo día,Oficina en casa,3592.67,sí
+V-00206,2026-04-07,Suministros de oficina,Carpetas,29.45,1,0.8,Estándar,Oficina en casa,5.89,sí
+V-00207,2026-03-05,Suministros de oficina,Almacenamiento,7.92,2,0.0,Segunda clase,Corporativo,15.84,sí
+V-00208,2026-12-22,Suministros de oficina,Arte,1.97,3,0.2,Segunda clase,Oficina en casa,4.73,sí
+V-00209,2026-05-04,Tecnología,Teléfonos,117.84,3,0.2,Estándar,Corporativo,282.82,sí
+V-00210,2026-01-16,Tecnología,Teléfonos,345.46,3,0.0,Estándar,Consumidor,1036.38,sí
+V-00211,2026-12-22,Suministros de oficina,Electrodomésticos,155.68,4,0.2,Primera clase,Corporativo,498.18,sí
+V-00212,2026-09-18,Suministros de oficina,Insumos,10.07,2,0.0,Segunda clase,Consumidor,20.14,sí
+V-00213,2026-11-06,Suministros de oficina,Papel,195.17,4,0.0,Primera clase,Oficina en casa,780.68,sí
+V-00214,2026-12-25,Tecnología,Teléfonos,132.22,3,0.4,Mismo día,Corporativo,238.0,sí
+V-00215,2026-12-23,Suministros de oficina,Electrodomésticos,8.25,3,0.0,Primera clase,Consumidor,24.75,sí
+V-00216,2026-06-23,Mobiliario,Decoración,17.11,10,0.0,Segunda clase,Oficina en casa,171.1,sí
+V-00217,2026-12-05,Suministros de oficina,Almacenamiento,7.12,9,0.2,Estándar,Corporativo,51.26,sí
+V-00218,2026-06-04,Suministros de oficina,Papel,17.82,1,0.0,Estándar,Consumidor,17.82,sí
+V-00219,2026-03-29,Mobiliario,Libreros,65.75,4,0.5,Estándar,Corporativo,131.5,sí
+V-00220,2026-08-13,Mobiliario,Decoración,373.57,3,0.2,Segunda clase,Corporativo,896.57,sí
+V-00221,2026-08-10,Tecnología,Teléfonos,8.89,6,0.2,Primera clase,Consumidor,42.67,sí
+V-00222,2026-10-16,Tecnología,Accesorios,7.29,3,0.0,Estándar,Oficina en casa,21.87,sí
+V-00223,2026-05-21,Suministros de oficina,Carpetas,158.47,2,0.7,Estándar,Consumidor,95.08,sí
+V-00224,2026-09-29,Suministros de oficina,Almacenamiento,177.86,7,0.0,Segunda clase,Consumidor,1245.02,sí
+V-00225,2026-04-09,Suministros de oficina,Papel,6.59,4,0.0,Estándar,Consumidor,26.36,sí
+V-00226,2026-05-29,Tecnología,Teléfonos,12.73,2,0.2,Primera clase,Consumidor,20.37,sí
+V-00227,2026-11-01,Suministros de oficina,Arte,67.12,1,0.2,Primera clase,Consumidor,53.7,sí
+V-00228,2026-10-18,Mobiliario,Sillas,37.99,4,0.3,Primera clase,Corporativo,106.37,sí
+V-00229,2026-11-20,Suministros de oficina,Carpetas,2.97,1,0.7,Mismo día,Consumidor,0.89,sí
+V-00230,2026-03-04,Tecnología,Copiadoras,662.66,5,0.2,Estándar,Corporativo,2650.64,sí
+V-00231,2026-02-04,Suministros de oficina,Carpetas,115.12,6,0.7,Estándar,Corporativo,207.22,sí
+V-00232,2026-09-13,Suministros de oficina,Almacenamiento,62.08,4,0.2,Primera clase,Corporativo,198.66,sí
+V-00233,2026-09-29,Suministros de oficina,Electrodomésticos,17.58,4,0.7,Mismo día,Consumidor,21.1,sí
+V-00234,2026-11-18,Suministros de oficina,Carpetas,7.01,2,0.8,Estándar,Consumidor,2.8,sí
+V-00235,2026-05-29,Tecnología,Accesorios,74.58,3,0.2,Primera clase,Oficina en casa,178.99,sí
+V-00236,2026-06-25,Suministros de oficina,Almacenamiento,27.12,4,0.0,Segunda clase,Consumidor,108.48,sí
+V-00237,2026-12-15,Suministros de oficina,Almacenamiento,293.68,4,0.0,Primera clase,Consumidor,1174.72,sí
+V-00238,2026-12-25,Mobiliario,Sillas,276.51,8,0.3,Estándar,Consumidor,1548.46,sí
+V-00239,2026-05-01,Tecnología,Copiadoras,595.93,1,0.7,Primera clase,Consumidor,178.78,sí
+V-00240,2026-09-04,Mobiliario,Libreros,71.79,5,0.32,Estándar,Consumidor,244.09,sí
+V-00241,2026-04-25,Mobiliario,Libreros,35.39,14,0.3,Estándar,Oficina en casa,346.82,sí
+V-00242,2026-03-25,Suministros de oficina,Papel,8.48,5,0.2,Segunda clase,Consumidor,33.92,sí
+V-00243,2026-05-08,Mobiliario,Mesas,166.99,5,0.3,Estándar,Consumidor,584.46,sí
+V-00244,2026-03-17,Suministros de oficina,Carpetas,7.31,3,0.2,Estándar,Corporativo,17.54,sí
+V-00245,2026-02-17,Suministros de oficina,Arte,9.61,4,0.0,Estándar,Corporativo,38.44,sí
+V-00246,2026-12-27,Tecnología,Copiadoras,436.78,11,0.0,Estándar,Corporativo,4804.58,sí
+V-00247,2026-11-19,Suministros de oficina,Carpetas,180.08,1,0.0,Estándar,Oficina en casa,180.08,sí
+V-00248,2026-02-12,Mobiliario,Sillas,193.04,4,0.0,Segunda clase,Consumidor,772.16,sí
+V-00249,2026-12-12,Mobiliario,Libreros,178.38,3,0.32,Segunda clase,Corporativo,363.9,sí
+V-00250,2026-04-13,Mobiliario,Mesas,501.22,3,0.45,Estándar,Consumidor,827.01,sí
+V-00251,2026-08-21,Suministros de oficina,Electrodomésticos,211.02,7,0.0,Segunda clase,Consumidor,1477.14,sí
+V-00252,2026-01-27,Suministros de oficina,Carpetas,27.58,8,0.8,Primera clase,Corporativo,44.13,sí
+V-00253,2026-10-15,Mobiliario,Sillas,304.91,5,0.2,Primera clase,Corporativo,1219.64,sí
+V-00254,2026-11-08,Suministros de oficina,Papel,8.48,4,0.2,Primera clase,Consumidor,27.14,sí
+V-00255,2026-09-08,Tecnología,Accesorios,94.85,1,0.0,Estándar,Oficina en casa,94.85,sí
+V-00256,2026-12-24,Suministros de oficina,Sujetadores,2.84,5,0.0,Mismo día,Consumidor,14.2,sí
+V-00257,2026-09-25,Suministros de oficina,Carpetas,3.55,7,0.7,Estándar,Corporativo,7.46,sí
+V-00258,2026-05-04,Mobiliario,Sillas,56.34,10,0.0,Primera clase,Consumidor,563.4,sí
+V-00259,2026-12-03,Tecnología,Accesorios,15.86,5,0.2,Primera clase,Consumidor,63.44,sí
+V-00260,2026-12-19,Suministros de oficina,Carpetas,9.71,5,0.8,Estándar,Consumidor,9.71,sí
+V-00261,2026-06-05,Mobiliario,Mesas,190.15,3,0.45,Estándar,Consumidor,313.75,sí
+V-00262,2026-05-26,Mobiliario,Mesas,132.11,8,0.3,Primera clase,Consumidor,739.82,sí
+V-00263,2026-07-10,Tecnología,Accesorios,15.53,6,0.2,Mismo día,Oficina en casa,74.54,sí
+V-00264,2026-08-05,Tecnología,Teléfonos,21.71,7,0.2,Estándar,Consumidor,121.58,sí
+V-00265,2026-07-29,Suministros de oficina,Arte,7.06,3,0.0,Estándar,Oficina en casa,21.18,sí
+V-00266,2026-03-06,Tecnología,Copiadoras,4.73,7,0.0,Segunda clase,Corporativo,33.11,sí
+V-00267,2026-11-09,Tecnología,Accesorios,12.46,4,0.2,Estándar,Consumidor,39.87,sí
+V-00268,2026-09-05,Suministros de oficina,Almacenamiento,127.29,6,0.1,Estándar,Consumidor,687.37,sí
+V-00269,2026-08-04,Mobiliario,Mesas,105.76,9,0.0,Segunda clase,Consumidor,951.84,sí
+V-00270,2026-09-01,Suministros de oficina,Carpetas,8.47,2,0.8,Primera clase,Corporativo,3.39,sí
+V-00271,2026-02-02,Suministros de oficina,Carpetas,9.79,5,0.0,Segunda clase,Consumidor,48.95,sí
+V-00272,2026-09-06,Suministros de oficina,Etiquetas,1.77,3,0.0,Segunda clase,Corporativo,5.31,sí
+V-00273,2026-08-02,Tecnología,Accesorios,66.38,2,0.7,Primera clase,Consumidor,39.83,sí
+V-00274,2026-11-18,Suministros de oficina,Electrodomésticos,257.67,3,0.1,Segunda clase,Consumidor,695.71,sí
+V-00275,2026-01-22,Suministros de oficina,Arte,42.65,6,0.0,Estándar,Corporativo,255.9,sí
+V-00276,2026-06-12,Suministros de oficina,Electrodomésticos,115.46,6,0.2,Mismo día,Corporativo,554.21,sí
+V-00277,2026-01-10,Tecnología,Accesorios,20.56,5,0.2,Estándar,Oficina en casa,82.24,sí
+V-00278,2026-10-16,Mobiliario,Libreros,92.66,4,0.2,Segunda clase,Consumidor,296.51,sí
+V-00279,2026-11-27,Tecnología,Teléfonos,120.76,3,0.4,Estándar,Corporativo,217.37,sí
+V-00280,2026-08-27,Suministros de oficina,Arte,6.7,7,0.0,Estándar,Consumidor,46.9,sí
+V-00281,2026-04-02,Suministros de oficina,Carpetas,11.13,2,0.2,Primera clase,Consumidor,17.81,sí
+V-00282,2026-12-06,Suministros de oficina,Almacenamiento,93.91,6,0.0,Segunda clase,Consumidor,563.46,sí
+V-00283,2026-04-08,Suministros de oficina,Carpetas,4.75,6,0.7,Primera clase,Corporativo,8.55,sí
+V-00284,2026-09-08,Suministros de oficina,Sobres,22.34,8,0.0,Segunda clase,Oficina en casa,178.72,sí
+V-00285,2026-12-18,Suministros de oficina,Papel,4.93,5,0.2,Segunda clase,Corporativo,19.72,sí
+V-00286,2026-12-13,Suministros de oficina,Electrodomésticos,21.34,11,0.0,Segunda clase,Corporativo,234.74,sí
+V-00287,2026-11-02,Suministros de oficina,Sobres,2.1,3,0.0,Segunda clase,Consumidor,6.3,sí
+V-00288,2026-09-12,Tecnología,Teléfonos,85.57,4,0.4,Primera clase,Consumidor,205.37,sí
+V-00289,2026-12-17,Tecnología,Teléfonos,207.55,2,0.4,Segunda clase,Corporativo,249.06,sí
+V-00290,2026-11-04,Mobiliario,Sillas,4.46,3,0.2,Mismo día,Corporativo,10.7,sí
+V-00291,2026-08-26,Tecnología,Teléfonos,166.5,4,0.2,Primera clase,Consumidor,532.8,sí
+V-00292,2026-09-02,Suministros de oficina,Electrodomésticos,21.1,3,0.2,Primera clase,Consumidor,50.64,sí
+V-00293,2026-12-29,Suministros de oficina,Almacenamiento,20.04,8,0.0,Estándar,Corporativo,160.32,sí
+V-00294,2026-11-03,Tecnología,Accesorios,359.2,4,0.7,Mismo día,Consumidor,431.04,sí
+V-00295,2026-04-26,Mobiliario,Libreros,282.15,2,0.32,Estándar,Consumidor,383.72,sí
+V-00296,2026-12-28,Mobiliario,Mesas,413.68,3,0.0,Estándar,Oficina en casa,1241.04,sí
+V-00297,2026-12-31,Suministros de oficina,Arte,5.33,4,0.0,Primera clase,Consumidor,21.32,sí
+V-00298,2026-08-25,Suministros de oficina,Carpetas,7.13,1,0.0,Mismo día,Consumidor,7.13,sí
+V-00299,2026-05-25,Tecnología,Accesorios,7.04,2,0.0,Segunda clase,Corporativo,14.08,sí
+V-00300,2026-06-20,Suministros de oficina,Electrodomésticos,19.96,9,0.1,Segunda clase,Oficina en casa,161.68,sí
+V-00301,2026-07-25,Mobiliario,Decoración,44.1,5,0.2,Segunda clase,Corporativo,176.4,sí
+V-00302,2026-05-05,Suministros de oficina,Carpetas,5.86,7,0.8,Primera clase,Corporativo,8.2,sí
+V-00303,2026-08-17,Tecnología,Teléfonos,13.1,1,0.2,Estándar,Oficina en casa,10.48,sí
+V-00304,2026-11-16,Suministros de oficina,Arte,11.55,1,0.2,Segunda clase,Oficina en casa,9.24,sí
+V-00305,2026-05-27,Suministros de oficina,Carpetas,13.8,12,0.7,Segunda clase,Consumidor,49.68,sí
+V-00306,2026-03-15,Suministros de oficina,Sujetadores,3.38,3,0.2,Estándar,Consumidor,8.11,sí
+V-00307,2026-12-12,Tecnología,Máquinas,45.89,2,0.0,Estándar,Corporativo,91.78,sí
+V-00308,2026-09-20,Mobiliario,Decoración,11.7,2,0.6,Estándar,Oficina en casa,9.36,sí
+V-00309,2026-03-09,Suministros de oficina,Papel,3.89,3,0.0,Estándar,Consumidor,11.67,sí
+V-00310,2026-10-05,Mobiliario,Sillas,29.04,3,0.2,Estándar,Oficina en casa,69.7,sí
+V-00311,2026-06-15,Suministros de oficina,Arte,11.44,4,0.0,Primera clase,Corporativo,45.76,sí
+V-00312,2026-05-13,Suministros de oficina,Etiquetas,12.78,5,0.0,Estándar,Consumidor,63.9,sí
+V-00313,2026-05-08,Suministros de oficina,Electrodomésticos,180.26,2,0.0,Primera clase,Consumidor,360.52,sí
+V-00314,2026-09-12,Suministros de oficina,Papel,11.73,3,0.2,Mismo día,Consumidor,28.15,sí
+V-00315,2026-04-11,Mobiliario,Mesas,305.83,5,0.45,Estándar,Oficina en casa,841.03,sí
+V-00316,2026-05-11,Tecnología,Teléfonos,219.84,5,0.2,Primera clase,Consumidor,879.36,sí
+V-00317,2026-03-12,Suministros de oficina,Papel,10.99,4,0.2,Primera clase,Consumidor,35.17,sí
+V-00318,2026-10-22,Suministros de oficina,Papel,18.68,5,0.2,Estándar,Corporativo,74.72,sí
+V-00319,2026-11-09,Suministros de oficina,Almacenamiento,3.09,4,0.2,Primera clase,Consumidor,9.89,sí
+V-00320,2026-11-29,Tecnología,Accesorios,15.42,3,0.2,Estándar,Oficina en casa,37.01,sí
+V-00321,2026-12-29,Suministros de oficina,Insumos,4.21,9,0.2,Primera clase,Consumidor,30.31,sí
+V-00322,2026-05-15,Mobiliario,Sillas,228.02,3,0.3,Estándar,Consumidor,478.84,sí
+V-00323,2026-02-10,Suministros de oficina,Carpetas,10.89,3,0.7,Estándar,Corporativo,9.8,sí
+V-00324,2026-05-17,Tecnología,Accesorios,120.3,2,0.2,Primera clase,Consumidor,192.48,sí
+V-00325,2026-10-27,Suministros de oficina,Arte,2.85,1,0.2,Estándar,Consumidor,2.28,sí
+V-00326,2026-01-21,Tecnología,Teléfonos,57.28,3,0.4,Primera clase,Corporativo,103.1,sí
+V-00327,2026-05-25,Mobiliario,Libreros,133.22,10,0.0,Segunda clase,Consumidor,1332.2,sí
+V-00328,2026-01-17,Suministros de oficina,Carpetas,9.52,5,0.8,Segunda clase,Corporativo,9.52,sí
+V-00329,2026-05-20,Suministros de oficina,Almacenamiento,87.97,4,0.0,Primera clase,Consumidor,351.88,sí
+V-00330,2026-12-09,Mobiliario,Decoración,38.59,4,0.3,Estándar,Corporativo,108.05,sí
+V-00331,2026-07-23,Suministros de oficina,Carpetas,6.28,8,0.7,Segunda clase,Corporativo,15.07,sí
+V-00332,2026-09-07,Suministros de oficina,Sobres,4.0,4,0.2,Primera clase,Corporativo,12.8,sí
+V-00333,2026-10-22,Suministros de oficina,Arte,4.52,7,0.0,Estándar,Consumidor,31.64,sí
+V-00334,2026-03-27,Mobiliario,Decoración,22.11,4,0.2,Estándar,Corporativo,70.75,sí
+V-00335,2026-05-05,Tecnología,Accesorios,30.05,6,0.0,Estándar,Corporativo,180.3,sí
+V-00336,2026-12-20,Suministros de oficina,Carpetas,27.0,4,0.7,Primera clase,Consumidor,32.4,sí
+V-00337,2026-11-03,Tecnología,Máquinas,483.1,4,0.0,Estándar,Consumidor,1932.4,sí
+V-00338,2026-08-23,Tecnología,Teléfonos,489.53,9,0.0,Mismo día,Consumidor,4405.77,sí
+V-00339,2026-11-03,Suministros de oficina,Papel,148.25,2,0.0,Primera clase,Consumidor,296.5,sí
+V-00340,2026-09-29,Tecnología,Accesorios,23.15,3,0.0,Estándar,Oficina en casa,69.45,sí
+V-00341,2026-12-05,Suministros de oficina,Almacenamiento,233.03,4,0.1,Segunda clase,Corporativo,838.91,sí
+V-00342,2026-09-29,Suministros de oficina,Arte,157.51,2,0.2,Estándar,Consumidor,252.02,sí
+V-00343,2026-10-25,Mobiliario,Libreros,156.96,1,0.5,Estándar,Corporativo,78.48,sí
+V-00344,2026-12-19,Suministros de oficina,Etiquetas,6.32,5,0.0,Segunda clase,Oficina en casa,31.6,sí
+V-00345,2026-10-25,Suministros de oficina,Papel,7.17,14,0.0,Primera clase,Consumidor,100.38,sí
+V-00346,2026-03-25,Suministros de oficina,Papel,13.63,3,0.0,Segunda clase,Consumidor,40.89,sí
+V-00347,2026-05-30,Mobiliario,Sillas,290.45,2,0.1,Segunda clase,Corporativo,522.81,sí
+V-00348,2026-12-08,Mobiliario,Decoración,2.07,1,0.6,Estándar,Corporativo,0.83,sí
+V-00349,2026-05-19,Suministros de oficina,Almacenamiento,16.23,4,0.2,Estándar,Consumidor,51.94,sí
+V-00350,2026-09-03,Suministros de oficina,Papel,6.0,1,0.0,Mismo día,Corporativo,6.0,sí
+V-00351,2026-10-20,Suministros de oficina,Almacenamiento,306.29,5,0.0,Estándar,Consumidor,1531.45,sí
+V-00352,2026-09-06,Suministros de oficina,Arte,6.53,2,0.0,Primera clase,Consumidor,13.06,sí
+V-00353,2026-01-18,Tecnología,Teléfonos,49.22,3,0.2,Estándar,Consumidor,118.13,sí
+V-00354,2026-06-18,Suministros de oficina,Carpetas,45.45,3,0.7,Primera clase,Consumidor,40.91,sí
+V-00355,2026-06-14,Mobiliario,Libreros,165.12,6,0.32,Estándar,Consumidor,673.69,sí
+V-00356,2026-05-17,Tecnología,Teléfonos,226.81,3,0.4,Primera clase,Corporativo,408.26,sí
+V-00357,2026-01-24,Tecnología,Accesorios,135.32,2,0.2,Estándar,Oficina en casa,216.51,sí
+V-00358,2026-10-25,Mobiliario,Sillas,230.82,4,0.2,Segunda clase,Oficina en casa,738.62,sí
+V-00359,2026-12-16,Suministros de oficina,Arte,3.84,10,0.0,Primera clase,Oficina en casa,38.4,sí
+V-00360,2026-05-19,Tecnología,Accesorios,82.89,5,0.2,Primera clase,Corporativo,331.56,sí
+V-00361,2026-06-28,Suministros de oficina,Almacenamiento,7.76,4,0.0,Segunda clase,Consumidor,31.04,sí
+V-00362,2026-04-04,Mobiliario,Sillas,52.49,5,0.2,Primera clase,Consumidor,209.96,sí
+V-00363,2026-09-04,Suministros de oficina,Almacenamiento,119.89,4,0.2,Estándar,Corporativo,383.65,sí
+V-00364,2026-09-03,Mobiliario,Mesas,273.95,1,0.3,Estándar,Consumidor,191.76,sí
+V-00365,2026-10-21,Suministros de oficina,Arte,7.38,1,0.2,Estándar,Oficina en casa,5.9,sí
+V-00366,2026-01-13,Suministros de oficina,Carpetas,6.49,5,0.2,Estándar,Consumidor,25.96,sí
+V-00367,2026-05-25,Mobiliario,Sillas,36.01,5,0.3,Segunda clase,Corporativo,126.03,sí
+V-00368,2026-09-21,Mobiliario,Decoración,38.75,2,0.6,Estándar,Consumidor,31.0,sí
+V-00369,2026-12-11,Mobiliario,Mesas,144.75,3,0.1,Estándar,Oficina en casa,390.82,sí
+V-00370,2026-10-28,Mobiliario,Sillas,12.53,3,0.0,Estándar,Consumidor,37.59,sí
+V-00371,2026-05-24,Suministros de oficina,Sobres,11.99,9,0.2,Estándar,Consumidor,86.33,sí
+V-00372,2026-07-09,Mobiliario,Decoración,232.84,5,0.2,Estándar,Oficina en casa,931.36,sí
+V-00373,2026-12-12,Mobiliario,Decoración,12.52,3,0.2,Segunda clase,Consumidor,30.05,sí
+V-00374,2026-11-10,Suministros de oficina,Papel,5.39,7,0.0,Mismo día,Corporativo,37.73,sí
+V-00375,2026-12-05,Suministros de oficina,Almacenamiento,4.22,7,0.0,Estándar,Consumidor,29.54,sí
+V-00376,2026-06-05,Mobiliario,Decoración,35.34,5,0.0,Estándar,Oficina en casa,176.7,sí
+V-00377,2026-05-30,Tecnología,Accesorios,10.26,4,0.2,Estándar,Corporativo,32.83,sí
+V-00378,2026-11-14,Suministros de oficina,Papel,13.21,1,0.2,Estándar,Oficina en casa,10.57,sí
+V-00379,2026-06-12,Tecnología,Teléfonos,112.42,3,0.2,Primera clase,Consumidor,269.81,sí
+V-00380,2026-03-23,Suministros de oficina,Carpetas,13.07,6,0.2,Segunda clase,Corporativo,62.74,sí
+V-00381,2026-05-18,Suministros de oficina,Almacenamiento,14.21,2,0.0,Estándar,Consumidor,28.42,sí
+V-00382,2026-12-30,Suministros de oficina,Carpetas,20.2,4,0.2,Segunda clase,Consumidor,64.64,sí
+V-00383,2026-05-25,Tecnología,Máquinas,212.85,4,0.2,Estándar,Consumidor,681.12,sí
+V-00384,2026-07-15,Tecnología,Accesorios,8.69,3,0.2,Estándar,Consumidor,20.86,sí
+V-00385,2026-09-12,Tecnología,Teléfonos,324.07,7,0.4,Estándar,Consumidor,1361.09,sí
+V-00386,2026-07-31,Suministros de oficina,Sujetadores,4.78,2,0.2,Segunda clase,Consumidor,7.65,sí
+V-00387,2026-11-22,Suministros de oficina,Carpetas,9.18,1,0.8,Segunda clase,Oficina en casa,1.84,sí
+V-00388,2026-06-29,Suministros de oficina,Sobres,4.13,3,0.0,Estándar,Corporativo,12.39,sí
+V-00389,2026-03-04,Mobiliario,Decoración,13.76,1,0.6,Estándar,Oficina en casa,5.5,sí
+V-00390,2026-12-27,Suministros de oficina,Papel,4.11,2,0.2,Estándar,Consumidor,6.58,sí
+V-00391,2026-09-20,Mobiliario,Decoración,200.03,4,0.2,Estándar,Consumidor,640.1,sí
+V-00392,2026-03-04,Suministros de oficina,Almacenamiento,85.07,4,0.2,Estándar,Consumidor,272.22,sí
+V-00393,2026-06-18,Tecnología,Teléfonos,107.64,1,0.2,Primera clase,Consumidor,86.11,sí
+V-00394,2026-04-21,Mobiliario,Mesas,76.91,3,0.2,Estándar,Consumidor,184.58,sí
+V-00395,2026-11-01,Mobiliario,Decoración,2.08,9,0.2,Primera clase,Corporativo,14.98,sí
+V-00396,2026-11-14,Tecnología,Accesorios,101.06,3,0.2,Estándar,Consumidor,242.54,sí
+V-00397,2026-09-25,Suministros de oficina,Papel,3.73,7,0.0,Estándar,Oficina en casa,26.11,sí
+V-00398,2026-01-10,Mobiliario,Decoración,8.11,5,0.6,Estándar,Corporativo,16.22,sí
+V-00399,2026-06-14,Suministros de oficina,Papel,31.83,2,0.0,Primera clase,Corporativo,63.66,sí
+V-00400,2026-11-14,Suministros de oficina,Carpetas,6.89,9,0.8,Primera clase,Consumidor,12.4,sí
+V-00401,2026-04-10,Tecnología,Accesorios,10.34,5,0.0,Estándar,Corporativo,51.7,sí
+V-00402,2026-05-29,Mobiliario,Sillas,154.12,5,0.3,Segunda clase,Oficina en casa,539.42,sí
+V-00403,2026-07-25,Mobiliario,Sillas,263.97,5,0.0,Segunda clase,Corporativo,1319.85,sí
+V-00404,2026-08-04,Suministros de oficina,Insumos,7.17,2,0.2,Estándar,Corporativo,11.47,sí
+V-00405,2026-09-30,Mobiliario,Mesas,351.23,4,0.45,Primera clase,Corporativo,772.71,sí
+V-00406,2026-12-28,Suministros de oficina,Insumos,6.38,2,0.0,Estándar,Consumidor,12.76,sí
+V-00407,2026-12-09,Tecnología,Copiadoras,126.89,5,0.3,Primera clase,Corporativo,444.12,sí
+V-00408,2026-11-26,Mobiliario,Libreros,84.19,8,0.15,Primera clase,Oficina en casa,572.49,sí
+V-00409,2026-08-04,Suministros de oficina,Carpetas,5.33,6,0.2,Estándar,Consumidor,25.58,sí
+V-00410,2026-06-30,Mobiliario,Decoración,21.43,8,0.2,Estándar,Corporativo,137.15,sí
+V-00411,2026-02-19,Suministros de oficina,Arte,4.41,4,0.2,Segunda clase,Oficina en casa,14.11,sí
+V-00412,2026-07-21,Suministros de oficina,Arte,2.83,2,0.2,Estándar,Consumidor,4.53,sí
+V-00413,2026-09-03,Suministros de oficina,Papel,396.62,4,0.2,Primera clase,Consumidor,1269.18,sí
+V-00414,2026-07-28,Mobiliario,Decoración,12.35,2,0.0,Estándar,Consumidor,24.7,sí
+V-00415,2026-02-01,Suministros de oficina,Papel,3.9,2,0.0,Estándar,Corporativo,7.8,sí
+V-00416,2026-04-08,Suministros de oficina,Carpetas,4.89,3,0.2,Estándar,Corporativo,11.74,sí
+V-00417,2026-09-05,Tecnología,Máquinas,193.26,4,0.2,Primera clase,Corporativo,618.43,sí
+V-00418,2026-08-25,Mobiliario,Mesas,22.62,1,0.0,Segunda clase,Corporativo,22.62,sí
+V-00419,2026-05-07,Suministros de oficina,Papel,6.93,3,0.0,Estándar,Consumidor,20.79,sí
+V-00420,2026-05-29,Tecnología,Copiadoras,581.64,4,0.4,Primera clase,Consumidor,1395.94,sí
+V-00421,2026-10-21,Mobiliario,Sillas,43.1,1,0.2,Estándar,Consumidor,34.48,sí
+V-00422,2026-06-02,Mobiliario,Decoración,2.68,3,0.0,Mismo día,Consumidor,8.04,sí
+V-00423,2026-07-01,Suministros de oficina,Electrodomésticos,8.68,1,0.0,Primera clase,Oficina en casa,8.68,sí
+V-00424,2026-11-02,Tecnología,Teléfonos,220.02,4,0.0,Segunda clase,Corporativo,880.08,sí
+V-00425,2026-06-19,Suministros de oficina,Carpetas,6.95,4,0.7,Estándar,Consumidor,8.34,sí
+V-00426,2026-04-25,Tecnología,Teléfonos,11.79,3,0.2,Estándar,Consumidor,28.3,sí
+V-00427,2026-06-08,Suministros de oficina,Etiquetas,2.34,4,0.0,Primera clase,Consumidor,9.36,sí
+V-00428,2026-06-26,Suministros de oficina,Almacenamiento,10.73,3,0.0,Segunda clase,Consumidor,32.19,sí
+V-00429,2026-02-02,Suministros de oficina,Carpetas,3.53,9,0.8,Primera clase,Corporativo,6.35,sí
+V-00430,2026-07-25,Mobiliario,Decoración,19.06,5,0.2,Segunda clase,Corporativo,76.24,sí
+V-00431,2026-08-29,Tecnología,Máquinas,122.52,5,0.2,Primera clase,Consumidor,490.08,sí
+V-00432,2026-11-24,Suministros de oficina,Papel,5.1,1,0.0,Primera clase,Corporativo,5.1,sí
+V-00433,2026-03-22,Suministros de oficina,Arte,5.04,2,0.0,Segunda clase,Consumidor,10.08,sí
+V-00434,2026-06-26,Tecnología,Teléfonos,9.77,2,0.2,Estándar,Oficina en casa,15.63,sí
+V-00435,2026-12-02,Suministros de oficina,Arte,7.07,4,0.0,Primera clase,Oficina en casa,28.28,sí
+V-00436,2026-10-07,Mobiliario,Sillas,114.65,4,0.2,Estándar,Oficina en casa,366.88,sí
+V-00437,2026-06-04,Suministros de oficina,Carpetas,7.32,2,0.2,Estándar,Corporativo,11.71,sí
+V-00438,2026-11-16,Mobiliario,Sillas,14.26,4,0.2,Estándar,Oficina en casa,45.63,sí
+V-00439,2026-10-24,Suministros de oficina,Papel,6.1,8,0.2,Estándar,Corporativo,39.04,sí
+V-00440,2026-05-20,Suministros de oficina,Electrodomésticos,125.23,5,0.0,Estándar,Consumidor,626.15,sí
+V-00441,2026-05-27,Tecnología,Accesorios,7.34,6,0.2,Estándar,Consumidor,35.23,sí
+V-00442,2026-11-05,Suministros de oficina,Carpetas,6.79,2,0.2,Estándar,Corporativo,10.86,sí
+V-00443,2026-12-23,Mobiliario,Decoración,39.65,6,0.0,Estándar,Oficina en casa,237.9,sí
+V-00444,2026-12-06,Suministros de oficina,Etiquetas,8.28,12,0.0,Segunda clase,Oficina en casa,99.36,sí
+V-00445,2026-02-08,Suministros de oficina,Electrodomésticos,46.87,2,0.2,Primera clase,Corporativo,74.99,sí
+V-00446,2026-03-23,Mobiliario,Libreros,31.99,6,0.2,Segunda clase,Oficina en casa,153.55,sí
+V-00447,2026-09-30,Tecnología,Teléfonos,44.09,3,0.4,Primera clase,Consumidor,79.36,sí
+V-00448,2026-04-19,Mobiliario,Libreros,111.44,4,0.32,Primera clase,Corporativo,303.12,sí
+V-00449,2026-05-02,Suministros de oficina,Papel,9.91,2,0.2,Estándar,Consumidor,15.86,sí
+V-00450,2026-12-20,Tecnología,Teléfonos,52.63,4,0.4,Primera clase,Consumidor,126.31,sí
+V-00451,2026-09-02,Mobiliario,Sillas,145.65,3,0.2,Estándar,Oficina en casa,349.56,sí
+V-00452,2026-09-27,Suministros de oficina,Sujetadores,3.39,4,0.2,Estándar,Oficina en casa,10.85,sí
+V-00453,2026-05-22,Tecnología,Copiadoras,80.01,4,0.0,Estándar,Consumidor,320.04,sí
+V-00454,2026-12-06,Tecnología,Accesorios,181.15,4,0.2,Estándar,Consumidor,579.68,sí
+V-00455,2026-12-03,Suministros de oficina,Papel,18.71,4,0.2,Segunda clase,Consumidor,59.87,sí
+V-00456,2026-06-06,Suministros de oficina,Electrodomésticos,114.55,4,0.0,Primera clase,Oficina en casa,458.2,sí
+V-00457,2026-05-31,Mobiliario,Sillas,91.56,5,0.3,Estándar,Consumidor,320.46,sí
+V-00458,2026-09-14,Tecnología,Teléfonos,93.64,3,0.2,Primera clase,Corporativo,224.74,sí
+V-00459,2026-05-25,Suministros de oficina,Etiquetas,15.49,3,0.2,Segunda clase,Corporativo,37.18,sí
+V-00460,2026-06-20,Mobiliario,Decoración,15.33,4,0.2,Estándar,Consumidor,49.06,sí
+V-00461,2026-11-18,Mobiliario,Decoración,41.63,4,0.6,Estándar,Oficina en casa,66.61,sí
+V-00462,2026-07-05,Suministros de oficina,Arte,2.07,2,0.2,Primera clase,Corporativo,3.31,sí
+V-00463,2026-08-30,Suministros de oficina,Electrodomésticos,17.74,3,0.2,Estándar,Consumidor,42.58,sí
+V-00464,2026-03-10,Suministros de oficina,Sobres,3.52,1,0.0,Primera clase,Corporativo,3.52,sí
+V-00465,2026-04-18,Mobiliario,Mesas,27.71,3,0.2,Primera clase,Corporativo,66.5,sí
+V-00466,2026-09-21,Mobiliario,Libreros,104.91,5,0.32,Estándar,Oficina en casa,356.69,sí
+V-00467,2026-12-21,Mobiliario,Libreros,40.33,1,0.15,Estándar,Oficina en casa,34.28,sí
+V-00468,2026-12-30,Mobiliario,Sillas,47.24,6,0.2,Primera clase,Oficina en casa,226.75,sí
+V-00469,2026-12-05,Mobiliario,Sillas,100.05,1,0.1,Estándar,Oficina en casa,90.04,sí
+V-00470,2026-03-16,Suministros de oficina,Carpetas,54.75,3,0.2,Segunda clase,Consumidor,131.4,sí
+V-00471,2026-04-13,Suministros de oficina,Papel,7.91,2,0.0,Estándar,Consumidor,15.82,sí
+V-00472,2026-11-15,Tecnología,Copiadoras,397.93,4,0.2,Primera clase,Consumidor,1273.38,sí
+V-00473,2026-12-04,Suministros de oficina,Papel,5.69,4,0.0,Primera clase,Consumidor,22.76,sí
+V-00474,2026-12-05,Mobiliario,Libreros,7.47,5,0.2,Segunda clase,Consumidor,29.88,sí
+V-00475,2026-12-09,Mobiliario,Sillas,174.23,5,0.3,Estándar,Corporativo,609.8,sí
+V-00476,2026-02-09,Suministros de oficina,Sujetadores,3.52,5,0.2,Primera clase,Corporativo,14.08,sí
+V-00477,2026-11-13,Tecnología,Accesorios,27.85,4,0.2,Primera clase,Consumidor,89.12,sí
+V-00478,2026-04-19,Suministros de oficina,Carpetas,73.42,3,0.2,Estándar,Oficina en casa,176.21,sí
+V-00479,2026-05-20,Suministros de oficina,Sobres,10.26,3,0.0,Estándar,Consumidor,30.78,sí
+V-00480,2026-09-13,Suministros de oficina,Papel,4.32,2,0.2,Segunda clase,Corporativo,6.91,sí
+V-00481,2026-01-13,Tecnología,Máquinas,333.26,1,0.4,Estándar,Corporativo,199.96,sí
+V-00482,2026-11-07,Tecnología,Accesorios,33.71,1,0.0,Primera clase,Consumidor,33.71,sí
+V-00483,2026-02-17,Suministros de oficina,Carpetas,2.36,8,0.2,Estándar,Corporativo,15.1,sí
+V-00484,2026-11-10,Suministros de oficina,Carpetas,14.13,3,0.2,Primera clase,Consumidor,33.91,sí
+V-00485,2026-12-02,Suministros de oficina,Arte,4.75,1,0.0,Mismo día,Corporativo,4.75,sí
+V-00486,2026-12-13,Suministros de oficina,Electrodomésticos,19.3,9,0.0,Estándar,Corporativo,173.7,sí
+V-00487,2026-07-15,Mobiliario,Sillas,29.53,1,0.2,Mismo día,Consumidor,23.62,sí
+V-00488,2026-11-07,Mobiliario,Sillas,67.79,6,0.2,Mismo día,Oficina en casa,325.39,sí
+V-00489,2026-11-18,Suministros de oficina,Carpetas,8.49,4,0.0,Primera clase,Corporativo,33.96,sí
+V-00490,2026-09-17,Mobiliario,Mesas,283.28,5,0.4,Segunda clase,Oficina en casa,849.84,sí
+V-00491,2026-05-22,Tecnología,Teléfonos,48.16,2,0.2,Estándar,Corporativo,77.06,sí
+V-00492,2026-04-20,Suministros de oficina,Papel,13.75,2,0.2,Primera clase,Consumidor,22.0,sí
+V-00493,2026-02-19,Suministros de oficina,Carpetas,5.35,5,0.2,Primera clase,Consumidor,21.4,sí
+V-00494,2026-02-09,Suministros de oficina,Etiquetas,4.56,5,0.0,Estándar,Corporativo,22.8,sí
+V-00495,2026-12-25,Suministros de oficina,Carpetas,2.03,8,0.0,Segunda clase,Corporativo,16.24,sí
+V-00496,2026-12-18,Suministros de oficina,Carpetas,14.52,12,0.7,Estándar,Consumidor,52.27,sí
+V-00497,2026-09-13,Suministros de oficina,Almacenamiento,13.61,2,0.0,Estándar,Consumidor,27.22,sí
+V-00498,2026-03-20,Tecnología,Accesorios,8.02,4,0.0,Primera clase,Consumidor,32.08,sí
+V-00499,2026-05-12,Suministros de oficina,Papel,7.45,1,0.2,Mismo día,Corporativo,5.96,sí
+V-00500,2026-11-16,Tecnología,Accesorios,12.04,1,0.2,Primera clase,Consumidor,9.63,sí

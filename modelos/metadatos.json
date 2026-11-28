@@ -1,0 +1,54 @@
+{
+  "categorias": [
+    "Mobiliario",
+    "Suministros de oficina",
+    "Tecnología"
+  ],
+  "cat_sub": {
+    "Mobiliario": [
+      "Decoración",
+      "Libreros",
+      "Mesas",
+      "Sillas"
+    ],
+    "Suministros de oficina": [
+      "Almacenamiento",
+      "Arte",
+      "Carpetas",
+      "Electrodomésticos",
+      "Etiquetas",
+      "Insumos",
+      "Papel",
+      "Sobres",
+      "Sujetadores"
+    ],
+    "Tecnología": [
+      "Accesorios",
+      "Copiadoras",
+      "Máquinas",
+      "Teléfonos"
+    ]
+  },
+  "rango_precio": {
+    "Mobiliario": [
+      1.74,
+      880.98
+    ],
+    "Suministros de oficina": [
+      1.14,
+      1889.99
+    ],
+    "Tecnología": [
+      0.99,
+      3999.99
+    ]
+  },
+  "descuento_max": 0.8,
+  "config": "CTGAN-D b500 e1000",
+  "epocas": 1000,
+  "batch": 500,
+  "filas_train": 8155,
+  "segundos_entrenamiento": 688.6,
+  "dispositivo": "cpu",
+  "torch": "2.15.0+cpu"
+}

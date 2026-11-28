@@ -1,0 +1,17 @@
+
+=== AJUSTE EN VALIDACIÓN (el ranking compara configs del MISMO modelo) ===
+                                     CTGAN-A b100 e300 (original)  CTGAN-B b100 e1000  CTGAN-C b500 e300  CTGAN-D b500 e1000  CTGAN-E b500 e1000 disc2  CTGAN-F b500 e1000 red512  TVAE-A b100 e300 (actual)  TVAE-B b500 e300  TVAE-C b500 e1000
+cumple_todas_las_reglas_%                                  85.700              91.875             85.250              92.225                    94.375                     87.350                     96.625            85.775             88.925
+Respeto a la condición_% ↑                                  5.676               5.588              6.029               6.618                     5.882                      6.029                        NaN               NaN                NaN
+TVD relaciones entre pares (21) ↓                           0.232               0.190              0.208               0.195                     0.186                      0.267                      0.219             0.256              0.270
+KS precio por categoría ↓                                   0.145               0.132              0.152               0.123                     0.125                      0.156                      0.104             0.120              0.175
+Error rel. precio mediano/subcat. ↓                         0.706               0.304              0.623               0.378                     0.334                      0.642                      0.229             0.619              0.459
+TSTR F1 categoría ↑                                         0.496               0.490              0.512               0.519                     0.507                      0.515                      0.531             0.475              0.477
+TSTR R² log(precio) ↑                                       0.334               0.429              0.234               0.417                     0.429                      0.275                      0.453             0.389              0.395
+Segundos de entrenamiento                                 561.900           1,964.500            203.100             694.200                 1,168.900                  1,092.200                    194.200            56.500            257.300
+RAM pico (MB)                                             471.000             488.000            498.000             500.000                   500.000                    525.000                    525.000           525.000            525.000
+RANKING PROMEDIO (menor = mejor)                            4.857               3.286              4.429               2.000                     2.143                      4.286                      1.000             2.667              2.333
+
+Mejor CTGAN: CTGAN-D b500 e1000
+
+Mejor TVAE: TVAE-A b100 e300 (actual)

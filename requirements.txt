@@ -1,0 +1,13 @@
+# PyTorch se instala APARTE (versión CPU, ~200 MB):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+ctgan==0.13.0
+pandas>=2.1
+numpy
+scipy
+scikit-learn
+matplotlib
+streamlit
+pytest
+# Solo si lees el Superstore en .xls / .xlsx:
+# openpyxl
+# xlrd

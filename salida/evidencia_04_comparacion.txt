@@ -1,0 +1,82 @@
+
+--- Copia de filas reales (Referencia) ---
+  semilla 42: reglas 100.0 %  TSTR-F1 0.516  muestreo 0.00 s
+  semilla 43: reglas 100.0 %  TSTR-F1 0.482  muestreo 0.00 s
+  semilla 44: reglas 100.0 %  TSTR-F1 0.513  muestreo 0.00 s
+
+--- Base independiente (Sin IA) ---
+  semilla 42: reglas 44.1 %  TSTR-F1 0.251  muestreo 0.00 s
+  semilla 43: reglas 43.6 %  TSTR-F1 0.259  muestreo 0.00 s
+  semilla 44: reglas 42.6 %  TSTR-F1 0.257  muestreo 0.00 s
+
+--- Base jerárquica (Sin IA) ---
+  semilla 42: reglas 100.0 %  TSTR-F1 0.520  muestreo 0.03 s
+  semilla 43: reglas 100.0 %  TSTR-F1 0.497  muestreo 0.03 s
+  semilla 44: reglas 100.0 %  TSTR-F1 0.512  muestreo 0.03 s
+
+--- Cópula gaussiana (Estadístico) ---
+  semilla 42: reglas 46.2 %  TSTR-F1 0.311  muestreo 0.00 s
+  semilla 43: reglas 44.7 %  TSTR-F1 0.338  muestreo 0.00 s
+  semilla 44: reglas 46.0 %  TSTR-F1 0.309  muestreo 0.00 s
+
+--- Cópula gaussiana + filtro (Estadístico) ---
+  semilla 42: reglas 100.0 %  TSTR-F1 0.254  muestreo 0.01 s
+  semilla 43: reglas 100.0 %  TSTR-F1 0.250  muestreo 0.01 s
+  semilla 44: reglas 100.0 %  TSTR-F1 0.252  muestreo 0.01 s
+
+--- TVAE (Profundo (VAE)) ---
+  semilla 42: reglas 95.7 %  TSTR-F1 0.447  muestreo 0.05 s
+  semilla 43: reglas 96.1 %  TSTR-F1 0.476  muestreo 0.04 s
+  semilla 44: reglas 96.0 %  TSTR-F1 0.490  muestreo 0.05 s
+
+--- TVAE + filtro (Profundo (VAE)) ---
+  semilla 42: reglas 100.0 %  TSTR-F1 0.439  muestreo 0.07 s
+  semilla 43: reglas 100.0 %  TSTR-F1 0.464  muestreo 0.06 s
+  semilla 44: reglas 100.0 %  TSTR-F1 0.448  muestreo 0.08 s
+
+--- TVAE estratificado + filtro (Profundo (VAE)) ---
+  semilla 42: reglas 100.0 %  TSTR-F1 0.449  muestreo 0.37 s
+  semilla 43: reglas 100.0 %  TSTR-F1 0.463  muestreo 0.38 s
+  semilla 44: reglas 100.0 %  TSTR-F1 0.472  muestreo 0.41 s
+
+--- CTGAN (Profundo (GAN)) ---
+  semilla 42: reglas 93.9 %  TSTR-F1 0.482  muestreo 0.05 s
+  semilla 43: reglas 93.6 %  TSTR-F1 0.467  muestreo 0.07 s
+  semilla 44: reglas 93.5 %  TSTR-F1 0.448  muestreo 0.05 s
+
+--- CTGAN + filtro (Profundo (GAN)) ---
+  semilla 42: reglas 100.0 %  TSTR-F1 0.456  muestreo 0.09 s
+  semilla 43: reglas 100.0 %  TSTR-F1 0.462  muestreo 0.12 s
+  semilla 44: reglas 100.0 %  TSTR-F1 0.477  muestreo 0.11 s
+
+--- CTGAN estratificado + filtro (Profundo (GAN)) ---
+  AVISO: solo 2002 de 2039 filas válidas
+  semilla 42: reglas 100.0 %  TSTR-F1 0.403  muestreo 17.72 s
+  AVISO: solo 1998 de 2039 filas válidas
+  semilla 43: reglas 100.0 %  TSTR-F1 0.402  muestreo 16.52 s
+  AVISO: solo 1999 de 2039 filas válidas
+  semilla 44: reglas 100.0 %  TSTR-F1 0.402  muestreo 16.36 s
+
+=== COMPARACIÓN (n=2039 filas, media de 3 semillas; ↓ menor es mejor, ↑ mayor es mejor) ===
+                                        Copia de filas reales  Base independiente  Base jerárquica  Cópula gaussiana  Cópula gaussiana + filtro    TVAE  TVAE + filtro  TVAE estratificado + filtro   CTGAN  CTGAN + filtro  CTGAN estratificado + filtro
+cumple_todas_las_reglas_%                             100.000              43.469          100.000            45.627                    100.000  95.929        100.000                      100.000  93.641         100.000                       100.000
+  precio_en_rango_%                                   100.000              99.559          100.000            99.673                    100.000  99.869        100.000                      100.000  99.755         100.000                       100.000
+  cantidad_valida_%                                   100.000             100.000          100.000           100.000                    100.000 100.000        100.000                      100.000 100.000         100.000                       100.000
+  descuento_en_rango_%                                100.000             100.000          100.000           100.000                    100.000 100.000        100.000                      100.000 100.000         100.000                       100.000
+  categoria_subcat_coherente_%                        100.000              43.518          100.000            45.709                    100.000  96.060        100.000                      100.000  93.886         100.000                       100.000
+KS precio (global) ↓                                    0.024               0.024            0.023             0.030                      0.075   0.046          0.041                        0.047   0.068           0.070                         0.037
+KS precio por categoría ↓                               0.047               0.262            0.047             0.144                      0.127   0.078          0.084                        0.081   0.079           0.077                         0.099
+Error rel. precio medio/categoría ↓                     0.043               0.518            0.154             0.169                      0.190   0.163          0.155                        0.160   0.097           0.065                         0.109
+Error rel. precio mediano/subcat. ↓                     0.132               1.390            0.125             2.033                      1.334   0.241          0.241                        0.244   0.229           0.232                         0.296
+TVD marginales (7 col.) ↓                               0.030               0.029            0.032             0.031                      0.084   0.079          0.086                        0.076   0.101           0.098                         0.087
+TVD relaciones entre pares (21) ↓                       0.081               0.114            0.085             0.113                      0.164   0.157          0.160                        0.150   0.178           0.171                         0.183
+TSTR F1 categoría ↑                                     0.504               0.256            0.510             0.319                      0.252   0.471          0.450                        0.461   0.466           0.465                         0.402
+TSTR R² log(precio) ↑                                   0.473              -0.055            0.486             0.157                      0.182   0.466          0.466                        0.469   0.439           0.453                         0.439
+Coincidencias exactas con train_% ↓                   100.000               0.213            1.847             0.147                      0.245   0.033          0.082                        0.082   0.033           0.016                         0.033
+DCR ratio (≈1 ideal; ≪1 memoriza)                       0.000               1.063            1.000             1.042                      1.002   1.000          1.000                        1.000   1.006           1.004                         1.003
+Demasiado cerca del train_% (≈5 ideal)                100.000               0.523            3.482             0.670                      1.569   2.240          2.321                        2.272   0.965           1.193                         1.500
+Filas únicas_%                                         87.543             100.000           99.755           100.000                     99.935 100.000         99.984                       99.984  99.984         100.000                        99.983
+Subcategorías cubiertas                                17.000              17.000           17.000            17.000                     17.000  17.000         17.000                       17.000  17.000          17.000                        17.000
+Segundos de entrenamiento                               0.000               0.000            0.000             0.000                      0.000 247.500        247.500                      247.500 688.600         688.600                       688.600
+
+Gráfico -> salida/grafico_comparacion.png

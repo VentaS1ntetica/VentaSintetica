@@ -1,0 +1,35 @@
+
+=== EVALUACIÓN (n=2039 filas por columna; ↓ = menor es mejor) ===
+                                         CTGAN  Línea base (sin IA)  Referencia: train real vs test
+cumple_todas_las_reglas_%               93.870               44.139                         100.000
+  precio_en_rango_%                     99.902               99.804                         100.000
+  cantidad_valida_%                    100.000              100.000                         100.000
+  descuento_en_rango_%                 100.000              100.000                         100.000
+  categoria_subcat_coherente_%          93.968               44.139                         100.000
+KS precio (global) ↓                     0.068                0.027                           0.015
+KS precio por categoría ↓                0.069                0.271                           0.038
+Error rel. precio medio/categoría ↓      0.060                0.577                           0.078
+Error rel. precio mediano/subcat. ↓      0.254                1.363                           0.083
+TVD marginales (7 col.) ↓                0.099                0.031                           0.021
+TVD relaciones entre pares (21) ↓        0.175                0.115                           0.059
+TSTR F1 categoría ↑                      0.482                0.251                           0.544
+TSTR R² log(precio) ↑                    0.440               -0.105                           0.488
+Coincidencias exactas con train_% ↓      0.049                0.294                         100.000
+DCR ratio (≈1 ideal; ≪1 memoriza)        1.006                1.063                           0.000
+Demasiado cerca del train_% (≈5 ideal)   0.785                0.441                         100.000
+Filas únicas_%                          99.951              100.000                          98.136
+Subcategorías cubiertas                 17.000               17.000                          17.000
+
+=== PRUEBA FUNCIONAL (importación simulada) ===
+  OK   500 filas
+  OK   columnas exactas
+  OK   sin nulos
+  OK   id_venta únicos
+  OK   subtotal = precio×cantidad×(1−desc)
+  OK   es_sintetico = sí en todas
+  OK   reglas 100 %
+
+=== RENDIMIENTO ===
+  Entrenamiento: 688.6 s  (1000 épocas, 8155 filas, cpu)
+  Generar 500 ventas válidas: 0.04 s  (CTGAN ya válido sin filtrar: 94.0%)
+Gráficos guardados en salida/
